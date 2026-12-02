@@ -1,0 +1,6 @@
+allowBuilds:
+  # Both come from histoire. Neither install script is needed:
+  # esbuild's platform binary arrives as an optional dependency,
+  # msw's script only copies a service worker into a public dir.
+  esbuild: false
+  msw: false
