@@ -1,0 +1,8 @@
+// editors and `vue-tsc -b` config files.
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.lib.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
