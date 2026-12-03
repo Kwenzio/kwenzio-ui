@@ -1,0 +1,26 @@
+import { defineConfig, mergeConfig } from "vitest/config";
+import { playwright } from "@vitest/browser-playwright";
+import viteConfig from "./vite.config.ts";
+
+// Reuse the library's Vite config so .vue files compile exactly as in the build.
+export default mergeConfig(
+  viteConfig,
+  defineConfig({
+    // Pre-bundle up front: if Vite discovers these mid-run it reloads the
+    // browser and tests can run twice or flake. Add new runtime deps here.
+    optimizeDeps: {
+      include: ["vue", "vitest-browser-vue"],
+    },
+    test: {
+      include: ["src/**/*.test.ts"],
+      // A real browser: focus, keyboard and ARIA behaviour is what this library
+      // sells, and that's where simulated DOMs (jsdom/happy-dom) diverge.
+      browser: {
+        enabled: true,
+        provider: playwright(),
+        instances: [{ browser: "chromium" }],
+        headless: true,
+      },
+    },
+  }),
+);
