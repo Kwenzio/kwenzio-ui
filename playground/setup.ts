@@ -6,8 +6,7 @@ import { primevuePT } from "./theme/primevue";
 import { kwenzioPT } from "./theme/kwenzio";
 
 export const setupVue3 = defineSetupVue3(({ app, variant }) => {
-  // Convention: a variant titled "Unstyled" gets no demo theme at all, so it
-  // shows the raw markup a user gets with zero styling.
+  // remove styles from unstyled variant
   const themed = variant?.title !== "Unstyled";
 
   app.use(PrimeVue, { unstyled: true, pt: themed ? primevuePT : {} });
