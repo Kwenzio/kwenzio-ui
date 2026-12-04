@@ -212,18 +212,25 @@ kwenzio-ui does not use PrimeIcons. PrimeIcons 8 does not have the MIT license, 
 ### Prerequisites
 
 - **Node.js 22** or newer (Vite 8 needs it).
-- **pnpm 12.** It is the only supported package manager. The `devEngines` field in `package.json` makes npm and yarn fail.
+- **A package manager.** **pnpm 12 is recommended.** npm and bun also work.
+  - Only pnpm uses the committed lockfile (`pnpm-lock.yaml`), so only pnpm installs exactly the dependency versions that we test with. npm and bun resolve the versions again and make their own lockfile. Do not commit that file.
+  - Only pnpm reads `pnpm-workspace.yaml`, which blocks install scripts that the project does not need.
+  - **Yarn does not work yet.** The `packageManager` field in `package.json` makes Corepack refuse to run yarn in this project.
+  - Use one package manager for each clone. To change, delete `node_modules/` first. The package managers cannot share it.
 
 ### Setup
 
 ```sh
 git clone git@github.com:Kwenzio/kwenzio-ui.git
 cd kwenzio-ui
-pnpm install
-pnpm exec playwright install chromium   # one time: the browser that the tests use
+pnpm install                              # or: npm install / bun install
+pnpm exec playwright install chromium     # one time: the browser that the tests use
+                                          # or: npx playwright … / bunx playwright …
 ```
 
 ### Scripts
+
+The commands below use pnpm. With npm, write `npm run <script>`. With bun, write `bun run <script>`.
 
 | Command              | What it does                                                      |
 | -------------------- | ----------------------------------------------------------------- |
