@@ -28,11 +28,25 @@
   "author": "",
   "license": "MIT",
   "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^12.25.1",
-      "onFail": "download"
-    }
+    "packageManager": [
+      {
+        "name": "pnpm",
+        "version": "^12.25.1",
+        "onFail": "download"
+      },
+      {
+        "name": "npm",
+        "onFail": "warn"
+      },
+      {
+        "name": "yarn",
+        "onFail": "warn"
+      },
+      {
+        "name": "bun",
+        "onFail": "warn"
+      }
+    ]
   },
   "type": "module",
   "devDependencies": {
