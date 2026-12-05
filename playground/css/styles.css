@@ -1,4 +1,3 @@
 @import "tailwindcss";
 
-:where(:root) {
-}
+@import "../../src/theme/theme.css";

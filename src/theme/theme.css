@@ -1,0 +1,172 @@
+@theme {
+  /* colors */
+  --kw-bg-color: #1b1b33;
+  --kw-primary-color: #f6ad86; /* primary button, links & focus rings */
+  --kw-on-primary-color: #1b1b33; /* text color on primary */
+  --kw-primary-hover-color: #f9c3a5;
+  --kw-text-color: #f7ede3; /* body & secondary text */
+  --kw-text-muted-color: #c3bdd3;
+  --kw-surface-color: #2c2c54;
+  --kw-accent-color: #f1a9c3; /* emphasis */
+  --kw-sage-color: #acc3a6; /* tags & charts */
+  --kw-on-sage-color: #1b1b33; /* text color on sage */
+  --kw-line-color: #44446e; /* divider lines */
+  --kw-line-strong-color: #c3bdd3; /* input & control borders */
+  --kw-info-color: #b4baf4; /* status colors */
+  --kw-success-color: #88aca6;
+  --kw-success-icon-color: #7fa8a0;
+  --kw-warning-color: #f2c14e;
+  --kw-warning-icon-color: #f2c14e;
+  --kw-error-color: #ffa5a5;
+  --kw-error-icon-color: #ff7a7a;
+
+  /* typography */
+  --kw-unbounded-font:
+    "Unbounded", sans-serif; /* headings & short display text */
+  --kw-manrope-font: "Manrope", sans-serif; /* body & paragraph text */
+  --kw-jetbrains-font:
+    "JetBrains Mono", monospace; /* terminal, code & API names */
+  --kw-h1-unbounded-font-size: 2rem;
+  --kw-h2-unbounded-font-size: 1.5rem;
+  --kw-h3-unbounded-font-size: 1.25rem;
+
+  --kw-body-l-manrope-font-size: 1.125rem;
+  --kw-body-manrope-font-size: 1rem;
+  --kw-body-s-manrope-font-size: 0.875rem;
+  --kw-body-xs-manrope-font-size: 0.75rem;
+
+  --kw-code-font-size: 0.875rem;
+
+  /* spacing */
+  --kw-spacing-1: 0.25rem;
+  --kw-spacing-2: 0.5rem;
+  --kw-spacing-3: 0.75rem;
+  --kw-spacing-4: 1rem;
+  --kw-spacing-5: 1.5rem;
+  --kw-spacing-6: 2rem;
+  --kw-spacing-7: 3rem;
+  --kw-spacing-8: 4rem;
+
+  /* corner radii */
+  --kw-radius-sm: 0.25rem;
+  --kw-radius-md: 0.5rem;
+  --kw-radius-lg: 0.75rem;
+  --kw-radius-icon: 1.375rem;
+  --kw-radius-pill: 9999px;
+}
+
+/* semantic tokens: what components use. */
+@theme {
+  /* surfaces */
+  --color-kw-bg: var(--kw-bg-color); /* app background */
+  --color-kw-surface: var(--kw-surface-color); /* cards, panels, popovers */
+
+  /* text */
+  --color-kw-fg: var(--kw-text-color);
+  --color-kw-fg-muted: var(--kw-text-muted-color);
+
+  /* borders */
+  --color-kw-border: var(--kw-line-color); /* dividers */
+  --color-kw-border-strong: var(--kw-line-strong-color); /* inputs & controls */
+
+  /* actions */
+  --color-kw-primary: var(--kw-primary-color);
+  --color-kw-primary-hover: var(--kw-primary-hover-color);
+  --color-kw-on-primary: var(--kw-on-primary-color);
+  --color-kw-link: var(--kw-primary-color);
+  --color-kw-focus: var(--kw-primary-color); /* focus rings */
+  --color-kw-accent: var(--kw-accent-color);
+
+  /* tags */
+  --color-kw-tag: var(--kw-sage-color);
+  --color-kw-on-tag: var(--kw-on-sage-color);
+
+  /* status */
+  --color-kw-info: var(--kw-info-color);
+  --color-kw-success: var(--kw-success-color);
+  --color-kw-success-icon: var(--kw-success-icon-color);
+  --color-kw-warning: var(--kw-warning-color);
+  --color-kw-warning-icon: var(--kw-warning-icon-color);
+  --color-kw-error: var(--kw-error-color);
+  --color-kw-error-icon: var(--kw-error-icon-color);
+
+  /* font families */
+  --font-kw-display: var(--kw-unbounded-font); /* headings */
+  --font-kw-body: var(--kw-manrope-font);
+  --font-kw-mono: var(--kw-jetbrains-font); /* code */
+
+  /* font sizes */
+  --text-kw-h1: var(--kw-h1-unbounded-font-size);
+  --text-kw-h2: var(--kw-h2-unbounded-font-size);
+  --text-kw-h3: var(--kw-h3-unbounded-font-size);
+  --text-kw-body-lg: var(--kw-body-l-manrope-font-size);
+  --text-kw-body: var(--kw-body-manrope-font-size);
+  --text-kw-body-sm: var(--kw-body-s-manrope-font-size);
+  --text-kw-body-xs: var(--kw-body-xs-manrope-font-size);
+  --text-kw-code: var(--kw-code-font-size);
+
+  /* spacing */
+  --spacing-kw-1: var(--kw-spacing-1);
+  --spacing-kw-2: var(--kw-spacing-2);
+  --spacing-kw-3: var(--kw-spacing-3);
+  --spacing-kw-4: var(--kw-spacing-4);
+  --spacing-kw-5: var(--kw-spacing-5);
+  --spacing-kw-6: var(--kw-spacing-6);
+  --spacing-kw-7: var(--kw-spacing-7);
+  --spacing-kw-8: var(--kw-spacing-8);
+
+  /* corner radii */
+  --radius-kw-sm: var(--kw-radius-sm);
+  --radius-kw-md: var(--kw-radius-md);
+  --radius-kw-lg: var(--kw-radius-lg);
+  --radius-kw-icon: var(--kw-radius-icon);
+  --radius-kw-pill: var(--kw-radius-pill);
+}
+
+/* light mode set */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --kw-bg-color: #fffbf7;
+    --kw-primary-color: #880c3f;
+    --kw-on-primary-color: #fffbf7;
+    --kw-primary-hover-color: #760a37;
+    --kw-text-color: #2c2c54;
+    --kw-text-muted-color: #444259;
+    --kw-surface-color: #f5d6ba;
+    --kw-accent-color: #880c3f;
+    --kw-sage-color: #acc3a6;
+    --kw-on-sage-color: #1b1b33;
+    --kw-line-color: #e3c4db;
+    --kw-line-strong-color: #444259;
+    --kw-info-color: #2c2c54;
+    --kw-success-color: #1c4d38;
+    --kw-success-icon-color: #2e7d5b;
+    --kw-warning-color: #5e3e0d;
+    --kw-warning-icon-color: #8f5e14;
+    --kw-error-color: #851b1b;
+    --kw-error-icon-color: #c62828;
+  }
+}
+
+/* light mode */
+:root[data-theme="light"] {
+  --kw-bg-color: #fffbf7;
+  --kw-primary-color: #880c3f;
+  --kw-on-primary-color: #fffbf7;
+  --kw-primary-hover-color: #760a37;
+  --kw-text-color: #2c2c54;
+  --kw-text-muted-color: #444259;
+  --kw-surface-color: #f5d6ba;
+  --kw-accent-color: #880c3f;
+  --kw-sage-color: #acc3a6;
+  --kw-on-sage-color: #1b1b33;
+  --kw-line-color: #e3c4db;
+  --kw-line-strong-color: #444259;
+  --kw-info-color: #2c2c54;
+  --kw-success-color: #1c4d38;
+  --kw-success-icon-color: #2e7d5b;
+  --kw-warning-color: #5e3e0d;
+  --kw-warning-icon-color: #8f5e14;
+  --kw-error-color: #851b1b;
+  --kw-error-icon-color: #c62828;
+}
