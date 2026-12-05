@@ -1,4 +1,4 @@
 import type { PrimeVuePTOptions } from "primevue/config";
 
-// sample styling for PrimeVue components
+// Kwenzio styles for PrimeVue components, applied through global PT
 export const primevuePT: PrimeVuePTOptions = {};

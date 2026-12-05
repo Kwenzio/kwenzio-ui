@@ -4,7 +4,12 @@ export type {
   KwenzioConfig,
   KwenzioGlobalPT,
   KwenzioComponentName,
+  KwenzioPrimeVueOptions,
 } from "./config";
+
+// Kwenzio presets. KwenzioUI applies them, unless `unstyled: true`
+export { primevuePT } from "./theme/primevue";
+export { kwenzioPT } from "./theme/kwenzio";
 
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";

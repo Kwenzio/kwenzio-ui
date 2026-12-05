@@ -20,7 +20,7 @@ export type PassThrough<Section extends string, Ctx> = {
   [K in Section]?: PTSection<Ctx>;
 };
 
-// context for function-form sections. `state` is internal state
+// context for function-form sections. `state` is internal
 export interface PTContext<Props, State = Record<string, never>> {
   props: Readonly<Props>;
   state: Readonly<State>;
@@ -34,16 +34,14 @@ export function resolveSection<Ctx>(
   return typeof section === "function" ? section(ctx) : section;
 }
 
-// merge section layers in order: internal → global → local.
+// merge the internal attributes with each layer in order
 export function mergeSection<Ctx>(
   internal: PTAttrs | undefined,
-  global: PTSection<Ctx>,
-  local: PTSection<Ctx>,
+  layers: readonly PTSection<Ctx>[],
   ctx: Ctx,
 ): PTAttrs {
   return mergeProps(
     internal ?? {},
-    resolveSection(global, ctx) ?? {},
-    resolveSection(local, ctx) ?? {},
+    ...layers.map((layer) => resolveSection(layer, ctx) ?? {}),
   ) as PTAttrs;
 }

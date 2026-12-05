@@ -1,4 +1,5 @@
 import { useKwenzioConfig, type KwenzioComponentName } from "../config";
+import { kwenzioPT } from "../theme/kwenzio";
 import { mergeSection, type PassThrough, type PTAttrs } from "../utils/pt";
 
 const toKebab = (name: string) =>
@@ -27,14 +28,17 @@ export function usePassThrough<Section extends string, Ctx>(
   const dataName = toKebab(name);
 
   function ptm(section: Section, internal?: PTAttrs): PTAttrs {
+    // `unstyled: true` removes the Kwenzio preset, not the user's own PT
+    const preset = config.unstyled
+      ? undefined
+      : (kwenzioPT[name] as PassThrough<Section, Ctx> | undefined);
     const global = config.pt?.[name] as PassThrough<Section, Ctx> | undefined;
     const hooks: PTAttrs = { "data-kw-section": section };
     if (section === "root") hooks["data-kw-name"] = dataName;
 
     return mergeSection(
       { ...hooks, ...internal },
-      global?.[section],
-      local()?.[section],
+      [preset?.[section], global?.[section], local()?.[section]],
       context(),
     );
   }

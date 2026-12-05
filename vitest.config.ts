@@ -9,7 +9,13 @@ export default mergeConfig(
     // Pre-bundle up front: if Vite discovers these mid-run it reloads the
     // browser and tests can run twice or flake. Add new runtime deps here.
     optimizeDeps: {
-      include: ["vue", "vitest-browser-vue"],
+      include: [
+        "vue",
+        "vitest-browser-vue",
+        "primevue/config",
+        "primevue/passthrough",
+        "primevue/button",
+      ],
     },
     test: {
       include: ["src/**/*.test.ts"],

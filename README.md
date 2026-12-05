@@ -52,29 +52,49 @@ pnpm add kwenzio-ui primevue vue
 
 ## Quick start
 
-Install PrimeVue in **unstyled mode**, then install the `KwenzioUI` plugin:
+Install the `KwenzioUI` plugin. It also installs PrimeVue for you, in **unstyled mode**:
 
 ```ts
 // main.ts
 import { createApp } from "vue";
-import PrimeVue from "primevue/config";
 import { KwenzioUI } from "kwenzio-ui";
 import App from "./App.vue";
 import "./styles.css"; // your Tailwind entry file
 
 const app = createApp(App);
 
-app.use(PrimeVue, { unstyled: true });
-app.use(KwenzioUI, {
-  pt: {
-    // Global Pass Through options for Kwenzio components, keyed by component name.
-  },
-});
+app.use(KwenzioUI);
 
 app.mount("#app");
 ```
 
-The plugin is **optional**. Every Kwenzio component works without it. It then uses an empty default configuration. Install the plugin when you want to set styles for all instances of a component in one place.
+`KwenzioUI` applies the Kwenzio styles to PrimeVue components (`primevuePT`) and to Kwenzio components (`kwenzioPT`). Do not call `app.use(PrimeVue)` after `KwenzioUI`. That replaces this setup.
+
+### Plugin options
+
+| Option     | What it does                                                                                                                                                     |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pt`       | Your global Pass Through options for Kwenzio components, keyed by component name. They add to the Kwenzio styles.                                                |
+| `primevue` | Options for PrimeVue (for example `locale`, `ripple` or `pt`). Your `pt` adds to the Kwenzio styles. Set `false` if you install PrimeVue yourself.               |
+| `unstyled` | `true` removes the Kwenzio styles (`primevuePT` and `kwenzioPT`). Your own `pt` stays. PrimeVue is always in unstyled mode, so this option does not change that. |
+
+```ts
+app.use(KwenzioUI, {
+  pt: {
+    // Kwenzio components, keyed by component name.
+  },
+  primevue: {
+    ripple: true,
+    pt: {
+      button: { root: { class: "uppercase" } },
+    },
+  },
+});
+```
+
+If your app already calls `app.use(PrimeVue)` before `KwenzioUI`, `KwenzioUI` updates that PrimeVue configuration. It sets `unstyled: true` and adds the Kwenzio styles.
+
+The plugin is **optional** for Kwenzio components. They work without it, with no Kwenzio styles. You must then install PrimeVue yourself, in unstyled mode. You can still use the exported `primevuePT` and `kwenzioPT` presets.
 
 ## Styling with Pass Through
 
@@ -105,11 +125,13 @@ app.use(KwenzioUI, {
 
 ### Merge order
 
-For each section, kwenzio-ui merges 3 layers in this order:
+For each section, kwenzio-ui merges 4 layers in this order:
 
 ```
-internal (the component's own attributes)  →  global (plugin)  →  local (pt prop)
+internal (the component's own attributes)  →  preset (kwenzioPT)  →  global (plugin)  →  local (pt prop)
 ```
+
+With `unstyled: true`, the preset layer is empty.
 
 The merge uses Vue's own [`mergeProps`](https://vuejs.org/api/render-function.html#mergeprops), so the rules are the same as for attributes in Vue templates:
 
@@ -167,13 +189,15 @@ kwenzio-ui is written in strict TypeScript and ships its types.
 To write a preset in its own file and keep full type checking, use the exported `KwenzioGlobalPT` type:
 
 ```ts
-// theme/kwenzio.ts
+// theme/my-pt.ts
 import type { KwenzioGlobalPT } from "kwenzio-ui";
 
-export const kwenzioPT: KwenzioGlobalPT = {
+export const myPT: KwenzioGlobalPT = {
   // Autocomplete lists every component and its sections.
 };
 ```
+
+Then install it with `app.use(KwenzioUI, { pt: myPT })`.
 
 The package also exports the building-block types `PassThrough`, `PTSection`, `PTAttrs` and `PTContext`.
 
@@ -215,7 +239,7 @@ kwenzio-ui does not use PrimeIcons. PrimeIcons 8 does not have the MIT license, 
 - **A package manager.** **pnpm 12 is recommended.** npm and bun also work.
   - Only pnpm uses the committed lockfile (`pnpm-lock.yaml`), so only pnpm installs exactly the dependency versions that we test with. npm and bun resolve the versions again and make their own lockfile. Do not commit that file.
   - Only pnpm reads `pnpm-workspace.yaml`, which blocks install scripts that the project does not need.
-  - **Yarn does not work yet.** The `packageManager` field in `package.json` makes Corepack refuse to run yarn in this project.
+  - **Yarn does not work yet.**
   - Use one package manager for each clone. To change, delete `node_modules/` first. The package managers cannot share it.
 
 ### Setup
@@ -246,7 +270,7 @@ Before you open a pull request, run `pnpm typecheck`, `pnpm test:run` and `pnpm 
 
 ### The playground
 
-Stories (`*.story.vue`) live next to their component in `src/`. The playground applies the demo themes from `playground/theme/` to every story, **except** a variant with the title `"Unstyled"`. That variant shows exactly what a user gets with zero styling. Every component must stay usable there.
+Stories (`*.story.vue`) live next to their component in `src/`. The playground installs `KwenzioUI` with the Kwenzio presets (`src/theme/`) for every story, **except** a variant with the title `"Unstyled"`. That variant gets `unstyled: true`. That variant shows exactly what a user gets with zero styling. Every component must stay usable there.
 
 ## License
 
