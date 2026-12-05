@@ -1,0 +1,6 @@
+/* Tailwind without Preflight: its reset would break the VitePress styles */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@import "kwenzio-ui/theme.css";

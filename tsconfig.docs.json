@@ -1,0 +1,9 @@
+// Docs site theme
+{
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    "paths": { "kwenzio-ui": ["./src/index.ts"] },
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.docs.tsbuildinfo"
+  },
+  "include": ["docs/.vitepress/theme/**/*.ts", "docs/.vitepress/theme/**/*.vue"]
+}

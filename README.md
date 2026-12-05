@@ -261,6 +261,9 @@ The commands below use pnpm. With npm, write `npm run <script>`. With bun, write
 | `pnpm story:dev`     | Starts the Histoire playground.                                   |
 | `pnpm story:build`   | Builds the playground as a static site.                           |
 | `pnpm story:preview` | Serves the built playground.                                      |
+| `pnpm docs:dev`      | Starts the documentation site (VitePress).                        |
+| `pnpm docs:build`    | Builds the documentation site into `docs/.vitepress/dist/`.       |
+| `pnpm docs:preview`  | Serves the built documentation site.                              |
 | `pnpm test`          | Runs the tests in watch mode, in a real Chromium browser.         |
 | `pnpm test:run`      | Runs the tests one time.                                          |
 | `pnpm typecheck`     | Type-checks everything: library, config files, stories and tests. |
