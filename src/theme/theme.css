@@ -1,3 +1,7 @@
+/* scan the library code for class names. Relative to this file:
+   src/ in the repository, dist/ in the installed package */
+@source "../";
+
 @theme {
   /* colors */
   --kw-bg-color: #1b1b33;

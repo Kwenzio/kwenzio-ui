@@ -9,12 +9,15 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./theme.css": "./dist/theme/theme.css",
     "./package.json": "./package.json"
   },
   "files": [
     "dist"
   ],
-  "sideEffects": false,
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "build": "vite build && vue-tsc -p tsconfig.lib.json",
     "typecheck": "vue-tsc -b --noEmit",

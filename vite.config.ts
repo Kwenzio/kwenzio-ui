@@ -1,5 +1,6 @@
 import { fileURLToPath, URL } from "node:url";
-import { defineConfig } from "vite";
+import { readFileSync } from "node:fs";
+import { defineConfig, type Plugin } from "vite";
 import vue from "@vitejs/plugin-vue";
 
 const external = [
@@ -9,8 +10,25 @@ const external = [
   /^@primeuix\//,
 ];
 
+// copy the theme CSS into dist/ unchanged, at the same relative path as in src/,
+// so its @source "../" points at dist/ in the installed package
+function copyTheme(): Plugin {
+  return {
+    name: "kwenzio:copy-theme",
+    apply: "build",
+    generateBundle() {
+      const file = fileURLToPath(new URL("./src/theme/theme.css", import.meta.url));
+      this.emitFile({
+        type: "asset",
+        fileName: "theme/theme.css",
+        source: readFileSync(file, "utf8"),
+      });
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [vue()],
+  plugins: [vue(), copyTheme()],
   build: {
     lib: {
       entry: {
