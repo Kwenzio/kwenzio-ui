@@ -20,16 +20,8 @@ Less time on UI foundations, more time on your product.
 
 ### Clean-room promise
 
-The equivalents of paid components are written from scratch. They are based on our own designs and on public specifications, such as the [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) and [RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545) (iCalendar). We never read or copy PrimeUI PRO code, PrimeBlocks code or PrimeTek templates. This keeps kwenzio-ui safe to use under the MIT license.
+Components unavailable in the MIT licensed PrimeVue are written from scratch. They are based on our own designs and on public specifications, such as the [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) and [RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545) (iCalendar). We never read or copy PrimeUI PRO code, PrimeBlocks code or PrimeTek templates. This keeps kwenzio-ui safe to use under the MIT license.
 
-## Components
-
-| Component                          | What it does                                                                       | Status      |
-| ---------------------------------- | ---------------------------------------------------------------------------------- | ----------- |
-| `KwEmptyState`                     | Shows a message when a page or a list has no content, with an icon and actions.    | Available   |
-| Styles for PrimeVue (`primevuePT`) | The Kwenzio look for PrimeVue's own components (for example Button and DataTable). | Not started |
-
-Until `primevuePT` has styles, PrimeVue components have no styles. You can style them with your own `pt` (see [Plugin options](#plugin-options)).
 
 ## Requirements
 

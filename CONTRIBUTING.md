@@ -156,16 +156,6 @@ Every new component must:
 - Every icon-only button needs an accessible name (`aria-label`).
 - Text and background colors must meet the WCAG AA contrast level.
 
-## Clean-room rules
-
-Kwenzio UI includes free equivalents of components that PrimeTek sells as PrimeUI PRO (for example a Scheduler or a Text Editor). To keep the library safe under the MIT license:
-
-- **Never read or copy PrimeUI PRO code, PrimeBlocks code or PrimeTek templates.** Do not use their demo pages as a design source.
-- Build from your own designs and from public specifications, such as the [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) and [RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545) for calendar data.
-- If you have read the source code of a paid PrimeTek product, do not contribute an equivalent of that product.
-
-Code that is similar to licensed code can cause a legal problem for every user of this library. If you are not sure, ask in the issue before you start.
-
 ## Dependencies and licenses
 
 - Ask in an issue before you add, remove or upgrade a dependency.
