@@ -4,6 +4,7 @@ import { avatarPreset } from "../components/KwAvatar/preset";
 import { badgePreset } from "../components/KwBadge/preset";
 import { buttonPreset } from "../components/KwButton/preset";
 import { cardPreset } from "../components/KwCard/preset";
+import { checkboxPreset } from "../components/KwCheckbox/preset";
 import { chipPreset } from "../components/KwChip/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
 import { emptyStatePreset } from "../components/KwEmptyState/preset";
@@ -15,9 +16,13 @@ import { inputTextPreset } from "../components/KwInputText/preset";
 import { messagePreset } from "../components/KwMessage/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
 import { progressSpinnerPreset } from "../components/KwProgressSpinner/preset";
+import { radioButtonPreset } from "../components/KwRadioButton/preset";
+import { selectButtonPreset } from "../components/KwSelectButton/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { tagPreset } from "../components/KwTag/preset";
 import { textareaPreset } from "../components/KwTextarea/preset";
+import { toggleButtonPreset } from "../components/KwToggleButton/preset";
+import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
 
 // Kwenzio styles for Kwenzio components, applied through global PT.
 // Each preset lives in its component folder
@@ -27,6 +32,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   badge: badgePreset,
   button: buttonPreset,
   card: cardPreset,
+  checkbox: checkboxPreset,
   chip: chipPreset,
   divider: dividerPreset,
   emptyState: emptyStatePreset,
@@ -38,7 +44,11 @@ export const kwenzioPT: KwenzioGlobalPT = {
   message: messagePreset,
   progressBar: progressBarPreset,
   progressSpinner: progressSpinnerPreset,
+  radioButton: radioButtonPreset,
+  selectButton: selectButtonPreset,
   skeleton: skeletonPreset,
   tag: tagPreset,
   textarea: textareaPreset,
+  toggleButton: toggleButtonPreset,
+  toggleSwitch: toggleSwitchPreset,
 };

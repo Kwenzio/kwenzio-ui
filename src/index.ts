@@ -53,6 +53,14 @@ export type {
   KwCardPassThrough,
 } from "./components/KwCard/types";
 
+export { default as KwCheckbox } from "./components/KwCheckbox/KwCheckbox.vue";
+export type {
+  KwCheckboxProps,
+  KwCheckboxSection,
+  KwCheckboxContext,
+  KwCheckboxPassThrough,
+} from "./components/KwCheckbox/types";
+
 export { default as KwChip } from "./components/KwChip/KwChip.vue";
 export type {
   KwChipProps,
@@ -142,6 +150,22 @@ export type {
   KwProgressSpinnerPassThrough,
 } from "./components/KwProgressSpinner/types";
 
+export { default as KwRadioButton } from "./components/KwRadioButton/KwRadioButton.vue";
+export type {
+  KwRadioButtonProps,
+  KwRadioButtonSection,
+  KwRadioButtonContext,
+  KwRadioButtonPassThrough,
+} from "./components/KwRadioButton/types";
+
+export { default as KwSelectButton } from "./components/KwSelectButton/KwSelectButton.vue";
+export type {
+  KwSelectButtonProps,
+  KwSelectButtonSection,
+  KwSelectButtonContext,
+  KwSelectButtonPassThrough,
+} from "./components/KwSelectButton/types";
+
 export { default as KwSkeleton } from "./components/KwSkeleton/KwSkeleton.vue";
 export type {
   KwSkeletonProps,
@@ -166,6 +190,22 @@ export type {
   KwTextareaContext,
   KwTextareaPassThrough,
 } from "./components/KwTextarea/types";
+
+export { default as KwToggleButton } from "./components/KwToggleButton/KwToggleButton.vue";
+export type {
+  KwToggleButtonProps,
+  KwToggleButtonSection,
+  KwToggleButtonContext,
+  KwToggleButtonPassThrough,
+} from "./components/KwToggleButton/types";
+
+export { default as KwToggleSwitch } from "./components/KwToggleSwitch/KwToggleSwitch.vue";
+export type {
+  KwToggleSwitchProps,
+  KwToggleSwitchSection,
+  KwToggleSwitchContext,
+  KwToggleSwitchPassThrough,
+} from "./components/KwToggleSwitch/types";
 
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";
