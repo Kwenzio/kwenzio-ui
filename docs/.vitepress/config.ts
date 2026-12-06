@@ -49,6 +49,8 @@ export default defineConfig({
           { text: "IconField", link: "/components/icon-field" },
           { text: "IftaLabel", link: "/components/ifta-label" },
           { text: "InputIcon", link: "/components/input-icon" },
+          { text: "InputNumber", link: "/components/input-number" },
+          { text: "InputOtp", link: "/components/input-otp" },
           { text: "InputText", link: "/components/input-text" },
           { text: "Message", link: "/components/message" },
           { text: "ProgressBar", link: "/components/progress-bar" },

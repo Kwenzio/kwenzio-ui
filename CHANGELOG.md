@@ -13,6 +13,11 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - The `icon` slot of `KwAvatar`, `KwChip`, `KwMessage` and `KwTag` gives the icon's classes and attributes in its scope.
   - `KwChip`: the remove icon is a focusable button with a name, and <kbd>Space</kbd> removes the chip. PrimeVue 4.5 hides it from screen readers.
   - The `badge` of `KwButton` gets the `KwBadge` styles.
+- Form wrappers: `KwInputText`, `KwTextarea`, `KwIconField`, `KwInputIcon`, `KwFloatLabel`, `KwIftaLabel`, `KwCheckbox`, `KwRadioButton`, `KwToggleSwitch`, `KwInputNumber`, `KwInputOtp`, `KwToggleButton` and `KwSelectButton`.
+  - The inputs in `KwInputNumber` and `KwInputOtp` get the `KwInputText` styles. The options of `KwSelectButton` get the `KwToggleButton` styles.
+  - `KwCheckbox` uses Lucide's `Check` and `Minus` icons. `KwInputNumber` uses Lucide's `ChevronUp`, `ChevronDown` and `X` icons.
+  - `KwInputOtp`: the root is a `role="group"`, and each input has its number as `aria-label`. PrimeVue gives the inputs no name.
+  - `KwInputText`: the type of `autocomplete` is `string`. Vue's exact type is too large for TypeScript to compare (error TS2590).
 - A docs page for each component.
 - `@lucide/vue` (ISC) as a dependency, for control icons. The Button loading icon, the Chip remove icon and the Message close icon are now Lucide icons. The icon slots and PrimeVue's icon-class props still replace them.
 - New tokens in `theme.css`:

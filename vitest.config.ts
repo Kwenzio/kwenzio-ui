@@ -35,6 +35,8 @@ export default mergeConfig(
         "primevue/checkbox",
         "primevue/radiobutton",
         "primevue/toggleswitch",
+        "primevue/inputnumber",
+        "primevue/inputotp",
         "primevue/togglebutton",
         "primevue/selectbutton",
         "@lucide/vue",

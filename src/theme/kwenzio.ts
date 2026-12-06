@@ -12,6 +12,8 @@ import { floatLabelPreset } from "../components/KwFloatLabel/preset";
 import { iconFieldPreset } from "../components/KwIconField/preset";
 import { iftaLabelPreset } from "../components/KwIftaLabel/preset";
 import { inputIconPreset } from "../components/KwInputIcon/preset";
+import { inputNumberPreset } from "../components/KwInputNumber/preset";
+import { inputOtpPreset } from "../components/KwInputOtp/preset";
 import { inputTextPreset } from "../components/KwInputText/preset";
 import { messagePreset } from "../components/KwMessage/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
@@ -40,6 +42,8 @@ export const kwenzioPT: KwenzioGlobalPT = {
   iconField: iconFieldPreset,
   iftaLabel: iftaLabelPreset,
   inputIcon: inputIconPreset,
+  inputNumber: inputNumberPreset,
+  inputOtp: inputOtpPreset,
   inputText: inputTextPreset,
   message: messagePreset,
   progressBar: progressBarPreset,

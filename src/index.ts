@@ -118,6 +118,22 @@ export type {
   KwInputIconPassThrough,
 } from "./components/KwInputIcon/types";
 
+export { default as KwInputNumber } from "./components/KwInputNumber/KwInputNumber.vue";
+export type {
+  KwInputNumberProps,
+  KwInputNumberSection,
+  KwInputNumberContext,
+  KwInputNumberPassThrough,
+} from "./components/KwInputNumber/types";
+
+export { default as KwInputOtp } from "./components/KwInputOtp/KwInputOtp.vue";
+export type {
+  KwInputOtpProps,
+  KwInputOtpSection,
+  KwInputOtpContext,
+  KwInputOtpPassThrough,
+} from "./components/KwInputOtp/types";
+
 export { default as KwInputText } from "./components/KwInputText/KwInputText.vue";
 export type {
   KwInputTextProps,
