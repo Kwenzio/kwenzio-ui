@@ -11,5 +11,14 @@ export type {
 export { primevuePT } from "./theme/primevue";
 export { kwenzioPT } from "./theme/kwenzio";
 
+// Components
+export { default as KwEmptyState } from "./components/KwEmptyState/KwEmptyState.vue";
+export type {
+  KwEmptyStateProps,
+  KwEmptyStateSection,
+  KwEmptyStateContext,
+  KwEmptyStatePassThrough,
+} from "./components/KwEmptyState/types";
+
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";

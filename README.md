@@ -94,13 +94,13 @@ app.use(KwenzioUI, {
 
 If your app already calls `app.use(PrimeVue)` before `KwenzioUI`, `KwenzioUI` updates that PrimeVue configuration. It sets `unstyled: true` and adds the Kwenzio styles.
 
-The plugin is **optional** for Kwenzio components. They work without it, with no Kwenzio styles. You must then install PrimeVue yourself, in unstyled mode. You can still use the exported `primevuePT` and `kwenzioPT` presets.
+The plugin is **optional** for Kwenzio components. Without it, they still use the `kwenzioPT` styles, but you cannot set `unstyled` or a global `pt`. For PrimeVue components, you must then install PrimeVue yourself, in unstyled mode. You can pass the exported `primevuePT` preset to it.
 
 ## Styling with Pass Through
 
 Pass Through (`pt`) lets you put attributes (classes, styles, event handlers, `aria-*`, `data-*`) on the **internal elements** of a component. Each internal element is a **section** with a name, for example `root`, `title` or `icon`. Each component documents its sections.
 
-> The examples below use `KwEmptyState`, the first planned component. Its exact section names are not final.
+> The examples below use `KwEmptyState`. Its sections are `root`, `icon`, `title`, `description` and `actions`.
 
 ### Global and local `pt`
 
