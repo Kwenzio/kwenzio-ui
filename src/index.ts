@@ -169,6 +169,15 @@ export type {
   KwInputTextPassThrough,
 } from "./components/KwInputText/types";
 
+export { default as KwListbox } from "./components/KwListbox/KwListbox.vue";
+export type {
+  KwListboxProps,
+  KwListboxSection,
+  KwListboxContext,
+  KwListboxPassThrough,
+  KwListboxSlots,
+} from "./components/KwListbox/types";
+
 export { default as KwMessage } from "./components/KwMessage/KwMessage.vue";
 export type {
   KwMessageProps,
@@ -176,6 +185,15 @@ export type {
   KwMessageContext,
   KwMessagePassThrough,
 } from "./components/KwMessage/types";
+
+export { default as KwMultiSelect } from "./components/KwMultiSelect/KwMultiSelect.vue";
+export type {
+  KwMultiSelectProps,
+  KwMultiSelectSection,
+  KwMultiSelectContext,
+  KwMultiSelectPassThrough,
+  KwMultiSelectSlots,
+} from "./components/KwMultiSelect/types";
 
 export { default as KwPopover } from "./components/KwPopover/KwPopover.vue";
 export type {
@@ -208,6 +226,15 @@ export type {
   KwRadioButtonContext,
   KwRadioButtonPassThrough,
 } from "./components/KwRadioButton/types";
+
+export { default as KwSelect } from "./components/KwSelect/KwSelect.vue";
+export type {
+  KwSelectProps,
+  KwSelectSection,
+  KwSelectContext,
+  KwSelectPassThrough,
+  KwSelectSlots,
+} from "./components/KwSelect/types";
 
 export { default as KwSelectButton } from "./components/KwSelectButton/KwSelectButton.vue";
 export type {

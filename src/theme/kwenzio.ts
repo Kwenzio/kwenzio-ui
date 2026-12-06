@@ -18,12 +18,15 @@ import { inputIconPreset } from "../components/KwInputIcon/preset";
 import { inputNumberPreset } from "../components/KwInputNumber/preset";
 import { inputOtpPreset } from "../components/KwInputOtp/preset";
 import { inputTextPreset } from "../components/KwInputText/preset";
+import { listboxPreset } from "../components/KwListbox/preset";
 import { messagePreset } from "../components/KwMessage/preset";
+import { multiSelectPreset } from "../components/KwMultiSelect/preset";
 import { popoverPreset } from "../components/KwPopover/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
 import { progressSpinnerPreset } from "../components/KwProgressSpinner/preset";
 import { radioButtonPreset } from "../components/KwRadioButton/preset";
 import { selectButtonPreset } from "../components/KwSelectButton/preset";
+import { selectPreset } from "../components/KwSelect/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { tagPreset } from "../components/KwTag/preset";
 import { textareaPreset } from "../components/KwTextarea/preset";
@@ -54,11 +57,14 @@ export const kwenzioPT: KwenzioGlobalPT = {
   inputNumber: inputNumberPreset,
   inputOtp: inputOtpPreset,
   inputText: inputTextPreset,
+  listbox: listboxPreset,
   message: messagePreset,
+  multiSelect: multiSelectPreset,
   popover: popoverPreset,
   progressBar: progressBarPreset,
   progressSpinner: progressSpinnerPreset,
   radioButton: radioButtonPreset,
+  select: selectPreset,
   selectButton: selectButtonPreset,
   skeleton: skeletonPreset,
   tag: tagPreset,
