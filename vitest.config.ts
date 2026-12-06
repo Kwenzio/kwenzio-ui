@@ -15,6 +15,7 @@ export default mergeConfig(
         "primevue/config",
         "primevue/passthrough",
         "primevue/button",
+        "primevue/badge",
         "@lucide/vue",
         "axe-core",
       ],

@@ -2,7 +2,7 @@
 import KwButton from "./KwButton.vue";
 
 const row = "flex flex-wrap items-center gap-kw-3 bg-kw-bg p-kw-4";
-const severities = [undefined, "secondary", "danger"] as const;
+const severities = [undefined, "secondary", "success", "info", "warn", "danger", "help", "contrast"] as const;
 </script>
 
 <template>
@@ -66,6 +66,27 @@ const severities = [undefined, "secondary", "danger"] as const;
           <template #icon="scope">
             <svg v-bind="scope" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <path d="M12 5v14M5 12h14" />
+            </svg>
+          </template>
+        </KwButton>
+      </div>
+    </Variant>
+
+    <Variant title="RTL">
+      <!-- the icon is at the start: on the right in RTL -->
+      <div dir="rtl" :class="row">
+        <KwButton label="إضافة">
+          <template #icon="scope">
+            <svg v-bind="scope" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+          </template>
+        </KwButton>
+        <KwButton label="التالي" icon-pos="right" variant="outlined">
+          <!-- a direction icon flips in RTL -->
+          <template #icon="scope">
+            <svg v-bind="scope" class="rtl:-scale-x-100" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
             </svg>
           </template>
         </KwButton>

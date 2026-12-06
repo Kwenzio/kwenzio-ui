@@ -12,6 +12,14 @@ export { primevuePT } from "./theme/primevue";
 export { kwenzioPT } from "./theme/kwenzio";
 
 // Components
+export { default as KwBadge } from "./components/KwBadge/KwBadge.vue";
+export type {
+  KwBadgeProps,
+  KwBadgeSection,
+  KwBadgeContext,
+  KwBadgePassThrough,
+} from "./components/KwBadge/types";
+
 export { default as KwButton } from "./components/KwButton/KwButton.vue";
 export type {
   KwButtonProps,

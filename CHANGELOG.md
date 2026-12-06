@@ -8,6 +8,7 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
 
 ### Added
 
+- The `KwButton` component, a wrapper around PrimeVue's Button. It takes the PrimeVue props, slots and events, and the Kwenzio `pt`.
 - A docs page for each component.
 - New tokens in `theme.css`:
   - `kw-on-status`: the text color on a filled status color.
