@@ -1,5 +1,7 @@
 # Kwenzio UI
 
+[![npm](https://img.shields.io/npm/v/kwenzio-ui)](https://www.npmjs.com/package/kwenzio-ui)
+
 **SaaS components for Vue 3, built on PrimeVue in unstyled mode and styled with Tailwind CSS v4.**
 
 **[Documentation](https://ui.kwenzio.com)** · [Getting started](https://ui.kwenzio.com/guide/getting-started) · [Components](#components) · [Contributing](./CONTRIBUTING.md)
