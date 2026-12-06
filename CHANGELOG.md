@@ -6,6 +6,8 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-06
+
 ### Added
 
 - The `KwButton` component, a wrapper around PrimeVue's Button. It takes the PrimeVue props, slots and events, and the Kwenzio `pt`.
@@ -66,5 +68,6 @@ The first release.
 - The `kwenzioPT` and `primevuePT` presets. `primevuePT` is empty for now.
 - The Pass Through types: `KwenzioGlobalPT`, `PassThrough`, `PTSection`, `PTAttrs` and `PTContext`.
 
-[Unreleased]: https://github.com/Kwenzio/kwenzio-ui/compare/v0.0.1...HEAD
+[Unreleased]: https://github.com/Kwenzio/kwenzio-ui/compare/v0.0.2...HEAD
+[0.0.2]: https://github.com/Kwenzio/kwenzio-ui/releases/tag/v0.0.2
 [0.0.1]: https://github.com/Kwenzio/kwenzio-ui/releases/tag/v0.0.1
