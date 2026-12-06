@@ -147,7 +147,7 @@
     --kw-success-icon-color: #2e7d5b;
     --kw-warning-color: #5e3e0d;
     --kw-warning-icon-color: #8f5e14;
-    --kw-error-color: #851b1b;
+    --kw-error-color: #b42318;
     --kw-error-icon-color: #c62828;
   }
 }
@@ -171,6 +171,6 @@
   --kw-success-icon-color: #2e7d5b;
   --kw-warning-color: #5e3e0d;
   --kw-warning-icon-color: #8f5e14;
-  --kw-error-color: #851b1b;
+  --kw-error-color: #b42318;
   --kw-error-icon-color: #c62828;
 }

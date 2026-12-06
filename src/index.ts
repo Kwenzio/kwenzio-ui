@@ -12,6 +12,14 @@ export { primevuePT } from "./theme/primevue";
 export { kwenzioPT } from "./theme/kwenzio";
 
 // Components
+export { default as KwButton } from "./components/KwButton/KwButton.vue";
+export type {
+  KwButtonProps,
+  KwButtonSection,
+  KwButtonContext,
+  KwButtonPassThrough,
+} from "./components/KwButton/types";
+
 export { default as KwEmptyState } from "./components/KwEmptyState/KwEmptyState.vue";
 export type {
   KwEmptyStateProps,
