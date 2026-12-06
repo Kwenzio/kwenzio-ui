@@ -1,7 +1,7 @@
 {
   "name": "kwenzio-ui",
-  "version": "0.0.0",
-  "description": "",
+  "version": "0.0.1",
+  "description": "SaaS components for Vue 3, built on PrimeVue in unstyled mode and styled with Tailwind CSS v4.",
   "types": "./dist/index.d.ts",
   "module": "./dist/index.js",
   "exports": {
@@ -13,7 +13,8 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "CHANGELOG.md"
   ],
   "sideEffects": [
     "**/*.css"
@@ -28,11 +29,27 @@
     "story:preview": "histoire preview",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "prepublishOnly": "pnpm typecheck && pnpm test:run && pnpm build"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "vue",
+    "vue3",
+    "primevue",
+    "tailwindcss",
+    "components",
+    "ui",
+    "saas",
+    "pass-through"
+  ],
+  "author": "Kwenzio",
   "license": "MIT",
+  "homepage": "https://ui.kwenzio.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kwenzio/kwenzio-ui.git"
+  },
+  "bugs": "https://github.com/Kwenzio/kwenzio-ui/issues",
   "devEngines": {
     "packageManager": [
       {
