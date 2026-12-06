@@ -1,0 +1,51 @@
+# stage a release on npm, with provenance. The owner approves it on npmjs.com with 2FA
+name: Publish
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+  id-token: write # OIDC: npm trusted publishing and provenance
+
+# one release at a time
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    # trusted publishing needs a GitHub-hosted runner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # install pnpm and Node, then run pnpm install. No cache in a release build
+      - uses: pnpm/setup@v3
+        with:
+          runtime: node@24
+          cache: false
+          require-lockfile: true
+
+      # the tag must be the version in package.json, for example v0.0.2
+      - name: Check the tag
+        run: |
+          version="v$(node -p 'require("./package.json").version')"
+          if [ "$GITHUB_REF_NAME" != "$version" ]; then
+            echo "::error::The tag $GITHUB_REF_NAME is not the package version $version"
+            exit 1
+          fi
+
+      # the tests run in Chromium
+      - run: pnpm exec playwright install --with-deps chromium
+
+      - run: pnpm typecheck
+      - run: pnpm test:run
+      - run: pnpm build
+
+      # staged publishing needs npm 11.15.0 or later
+      - run: npm install --global npm@11
+
+      # no token: npm uses OIDC. The version stays hidden until the owner approves it
+      - run: npm stage publish --provenance
