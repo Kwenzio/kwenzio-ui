@@ -37,6 +37,7 @@ export default defineConfig({
       {
         text: "Components",
         items: [
+          { text: "Accordion", link: "/components/accordion" },
           { text: "AutoComplete", link: "/components/auto-complete" },
           { text: "Avatar", link: "/components/avatar" },
           { text: "AvatarGroup", link: "/components/avatar-group" },
@@ -71,6 +72,8 @@ export default defineConfig({
           { text: "Select", link: "/components/select" },
           { text: "SelectButton", link: "/components/select-button" },
           { text: "Skeleton", link: "/components/skeleton" },
+          { text: "Stepper", link: "/components/stepper" },
+          { text: "Tabs", link: "/components/tabs" },
           { text: "Tag", link: "/components/tag" },
           { text: "Textarea", link: "/components/textarea" },
           { text: "TieredMenu", link: "/components/tiered-menu" },

@@ -1,4 +1,5 @@
 import type { KwenzioGlobalPT } from "../config";
+import { accordionContentPreset, accordionHeaderPreset, accordionPanelPreset, accordionPreset } from "../components/KwAccordion/preset";
 import { autoCompletePreset } from "../components/KwAutoComplete/preset";
 import { avatarGroupPreset } from "../components/KwAvatarGroup/preset";
 import { avatarPreset } from "../components/KwAvatar/preset";
@@ -34,6 +35,8 @@ import { radioButtonPreset } from "../components/KwRadioButton/preset";
 import { selectButtonPreset } from "../components/KwSelectButton/preset";
 import { selectPreset } from "../components/KwSelect/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
+import { stepItemPreset, stepListPreset, stepPanelPreset, stepPanelsPreset, stepperPreset, stepPreset } from "../components/KwStepper/preset";
+import { tabListPreset, tabPanelPreset, tabPanelsPreset, tabPreset, tabsPreset } from "../components/KwTabs/preset";
 import { tagPreset } from "../components/KwTag/preset";
 import { textareaPreset } from "../components/KwTextarea/preset";
 import { tieredMenuPreset } from "../components/KwTieredMenu/preset";
@@ -46,6 +49,10 @@ import { tooltipPreset } from "../components/KwTooltip/preset";
 // Kwenzio styles for Kwenzio components, applied through global PT.
 // Each preset lives in its component folder
 export const kwenzioPT: KwenzioGlobalPT = {
+  accordion: accordionPreset,
+  accordionContent: accordionContentPreset,
+  accordionHeader: accordionHeaderPreset,
+  accordionPanel: accordionPanelPreset,
   autoComplete: autoCompletePreset,
   avatar: avatarPreset,
   avatarGroup: avatarGroupPreset,
@@ -81,6 +88,17 @@ export const kwenzioPT: KwenzioGlobalPT = {
   select: selectPreset,
   selectButton: selectButtonPreset,
   skeleton: skeletonPreset,
+  step: stepPreset,
+  stepItem: stepItemPreset,
+  stepList: stepListPreset,
+  stepPanel: stepPanelPreset,
+  stepPanels: stepPanelsPreset,
+  stepper: stepperPreset,
+  tab: tabPreset,
+  tabList: tabListPreset,
+  tabPanel: tabPanelPreset,
+  tabPanels: tabPanelsPreset,
+  tabs: tabsPreset,
   tag: tagPreset,
   textarea: textareaPreset,
   tieredMenu: tieredMenuPreset,

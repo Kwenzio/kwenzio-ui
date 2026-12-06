@@ -12,6 +12,39 @@ export { primevuePT } from "./theme/primevue";
 export { kwenzioPT } from "./theme/kwenzio";
 
 // Components
+export { default as KwAccordion } from "./components/KwAccordion/KwAccordion.vue";
+export type {
+  KwAccordionProps,
+  KwAccordionSection,
+  KwAccordionContext,
+  KwAccordionPassThrough,
+  KwAccordionSlots,
+} from "./components/KwAccordion/types";
+
+export { default as KwAccordionContent } from "./components/KwAccordion/KwAccordionContent.vue";
+export type {
+  KwAccordionContentProps,
+  KwAccordionContentSection,
+  KwAccordionContentContext,
+  KwAccordionContentPassThrough,
+} from "./components/KwAccordion/types";
+
+export { default as KwAccordionHeader } from "./components/KwAccordion/KwAccordionHeader.vue";
+export type {
+  KwAccordionHeaderProps,
+  KwAccordionHeaderSection,
+  KwAccordionHeaderContext,
+  KwAccordionHeaderPassThrough,
+} from "./components/KwAccordion/types";
+
+export { default as KwAccordionPanel } from "./components/KwAccordion/KwAccordionPanel.vue";
+export type {
+  KwAccordionPanelProps,
+  KwAccordionPanelSection,
+  KwAccordionPanelContext,
+  KwAccordionPanelPassThrough,
+} from "./components/KwAccordion/types";
+
 export { default as KwAutoComplete } from "./components/KwAutoComplete/KwAutoComplete.vue";
 export type {
   KwAutoCompleteProps,
@@ -303,6 +336,95 @@ export type {
   KwSkeletonContext,
   KwSkeletonPassThrough,
 } from "./components/KwSkeleton/types";
+
+export { default as KwStep } from "./components/KwStepper/KwStep.vue";
+export type {
+  KwStepProps,
+  KwStepSection,
+  KwStepContext,
+  KwStepPassThrough,
+} from "./components/KwStepper/types";
+
+export { default as KwStepItem } from "./components/KwStepper/KwStepItem.vue";
+export type {
+  KwStepItemProps,
+  KwStepItemSection,
+  KwStepItemContext,
+  KwStepItemPassThrough,
+} from "./components/KwStepper/types";
+
+export { default as KwStepList } from "./components/KwStepper/KwStepList.vue";
+export type {
+  KwStepListProps,
+  KwStepListSection,
+  KwStepListContext,
+  KwStepListPassThrough,
+} from "./components/KwStepper/types";
+
+export { default as KwStepPanel } from "./components/KwStepper/KwStepPanel.vue";
+export type {
+  KwStepPanelProps,
+  KwStepPanelSection,
+  KwStepPanelContext,
+  KwStepPanelPassThrough,
+} from "./components/KwStepper/types";
+
+export { default as KwStepPanels } from "./components/KwStepper/KwStepPanels.vue";
+export type {
+  KwStepPanelsProps,
+  KwStepPanelsSection,
+  KwStepPanelsContext,
+  KwStepPanelsPassThrough,
+} from "./components/KwStepper/types";
+
+export { default as KwStepper } from "./components/KwStepper/KwStepper.vue";
+export type {
+  KwStepperProps,
+  KwStepperSection,
+  KwStepperContext,
+  KwStepperPassThrough,
+} from "./components/KwStepper/types";
+
+export { default as KwTab } from "./components/KwTabs/KwTab.vue";
+export type {
+  KwTabProps,
+  KwTabSection,
+  KwTabContext,
+  KwTabPassThrough,
+} from "./components/KwTabs/types";
+
+export { default as KwTabList } from "./components/KwTabs/KwTabList.vue";
+export type {
+  KwTabListProps,
+  KwTabListSection,
+  KwTabListContext,
+  KwTabListPassThrough,
+} from "./components/KwTabs/types";
+
+export { default as KwTabPanel } from "./components/KwTabs/KwTabPanel.vue";
+export type {
+  KwTabPanelProps,
+  KwTabPanelSection,
+  KwTabPanelContext,
+  KwTabPanelPassThrough,
+} from "./components/KwTabs/types";
+
+export { default as KwTabPanels } from "./components/KwTabs/KwTabPanels.vue";
+export type {
+  KwTabPanelsProps,
+  KwTabPanelsSection,
+  KwTabPanelsContext,
+  KwTabPanelsPassThrough,
+} from "./components/KwTabs/types";
+
+export { default as KwTabs } from "./components/KwTabs/KwTabs.vue";
+export type {
+  KwTabsProps,
+  KwTabsSection,
+  KwTabsContext,
+  KwTabsPassThrough,
+  KwTabsSlots,
+} from "./components/KwTabs/types";
 
 export { default as KwTag } from "./components/KwTag/KwTag.vue";
 export type {

@@ -33,6 +33,14 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - `KwMultiSelect`: the checkbox in each option has `aria-hidden="true"`, because the option already has `aria-selected`. The X of a chip removes the value.
   - `KwAutoComplete`: the dropdown button gets the name "Show options". PrimeVue gives it no name. A chip that has the focus (<kbd>←</kbd> <kbd>→</kbd>) shows a focus ring.
   - `KwFileUpload`: the file input has the `hidden` attribute. The remove button gets the name "Remove", and the progress bar the name "Upload progress". The image preview is decorative (`alt=""`).
+- Navigation wrappers: `KwBreadcrumb`, `KwMenu`, `KwTieredMenu`, `KwPaginator`, `KwTimeline`, and the groups `KwTabs` (`KwTabList`, `KwTab`, `KwTabPanels`, `KwTabPanel`), `KwAccordion` (`KwAccordionPanel`, `KwAccordionHeader`, `KwAccordionContent`) and `KwStepper` (`KwStepList`, `KwStep`, `KwStepPanels`, `KwStepPanel`, `KwStepItem`).
+  - A PrimeVue group gets one wrapper for each part. Each part has its own `pt` prop and global key.
+  - The control icons are Lucide icons, for example `ChevronRight`, `ChevronDown`, `ChevronUp` and `ChevronsLeft`. Icons that point in a direction flip in right-to-left pages.
+  - The `separator` slot of `KwBreadcrumb`, the `previcon`/`nexticon` slots of `KwTabs` and the `expandicon`/`collapseicon` slots of `KwAccordion` give the icon's classes and attributes in their scope (`KwBreadcrumbSlots`, `KwTabsSlots`, `KwAccordionSlots`).
+  - `KwBreadcrumb`: the `<nav>` gets the name "Breadcrumb", unless you give `aria-label`. PrimeVue gives it no name.
+  - `KwMenu` and `KwTieredMenu` expose PrimeVue's methods: `toggle()`, `show()` and `hide()`.
+  - `KwTabs`, `KwTab`, `KwTabPanel` and `KwAccordionPanel` declare PrimeVue's required `value` prop.
+  - The page Selects and the page input of `KwPaginator` get the `KwSelect`, `KwInputNumber` and `KwInputText` styles.
 - A docs page for each component.
 - `@lucide/vue` (ISC) as a dependency, for control icons. The Button loading icon, the Chip remove icon and the Message close icon are now Lucide icons. The icon slots and PrimeVue's icon-class props still replace them.
 - New tokens in `theme.css`:
