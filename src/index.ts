@@ -78,6 +78,46 @@ export type {
   KwEmptyStatePassThrough,
 } from "./components/KwEmptyState/types";
 
+export { default as KwFloatLabel } from "./components/KwFloatLabel/KwFloatLabel.vue";
+export type {
+  KwFloatLabelProps,
+  KwFloatLabelSection,
+  KwFloatLabelContext,
+  KwFloatLabelPassThrough,
+} from "./components/KwFloatLabel/types";
+
+export { default as KwIconField } from "./components/KwIconField/KwIconField.vue";
+export type {
+  KwIconFieldProps,
+  KwIconFieldSection,
+  KwIconFieldContext,
+  KwIconFieldPassThrough,
+} from "./components/KwIconField/types";
+
+export { default as KwIftaLabel } from "./components/KwIftaLabel/KwIftaLabel.vue";
+export type {
+  KwIftaLabelProps,
+  KwIftaLabelSection,
+  KwIftaLabelContext,
+  KwIftaLabelPassThrough,
+} from "./components/KwIftaLabel/types";
+
+export { default as KwInputIcon } from "./components/KwInputIcon/KwInputIcon.vue";
+export type {
+  KwInputIconProps,
+  KwInputIconSection,
+  KwInputIconContext,
+  KwInputIconPassThrough,
+} from "./components/KwInputIcon/types";
+
+export { default as KwInputText } from "./components/KwInputText/KwInputText.vue";
+export type {
+  KwInputTextProps,
+  KwInputTextSection,
+  KwInputTextContext,
+  KwInputTextPassThrough,
+} from "./components/KwInputText/types";
+
 export { default as KwMessage } from "./components/KwMessage/KwMessage.vue";
 export type {
   KwMessageProps,
@@ -118,6 +158,14 @@ export type {
   KwTagPassThrough,
   KwTagSlots,
 } from "./components/KwTag/types";
+
+export { default as KwTextarea } from "./components/KwTextarea/KwTextarea.vue";
+export type {
+  KwTextareaProps,
+  KwTextareaSection,
+  KwTextareaContext,
+  KwTextareaPassThrough,
+} from "./components/KwTextarea/types";
 
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";
