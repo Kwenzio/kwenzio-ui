@@ -70,6 +70,15 @@ export type {
   KwChipSlots,
 } from "./components/KwChip/types";
 
+export { default as KwConfirmDialog } from "./components/KwConfirmDialog/KwConfirmDialog.vue";
+export type {
+  KwConfirmDialogProps,
+  KwConfirmDialogSection,
+  KwConfirmDialogContext,
+  KwConfirmDialogPassThrough,
+} from "./components/KwConfirmDialog/types";
+export { useKwConfirm, type KwConfirmMethods } from "./components/KwConfirmDialog/useKwConfirm";
+
 export { default as KwDialog } from "./components/KwDialog/KwDialog.vue";
 export type {
   KwDialogProps,
@@ -232,6 +241,16 @@ export type {
   KwTextareaContext,
   KwTextareaPassThrough,
 } from "./components/KwTextarea/types";
+
+export { default as KwToast } from "./components/KwToast/KwToast.vue";
+export type {
+  KwToastProps,
+  KwToastSection,
+  KwToastContext,
+  KwToastPassThrough,
+  KwToastSlots,
+} from "./components/KwToast/types";
+export { useKwToast } from "./components/KwToast/useKwToast";
 
 export { default as KwToggleButton } from "./components/KwToggleButton/KwToggleButton.vue";
 export type {

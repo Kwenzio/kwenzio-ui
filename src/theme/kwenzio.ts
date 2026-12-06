@@ -6,6 +6,7 @@ import { buttonPreset } from "../components/KwButton/preset";
 import { cardPreset } from "../components/KwCard/preset";
 import { checkboxPreset } from "../components/KwCheckbox/preset";
 import { chipPreset } from "../components/KwChip/preset";
+import { confirmDialogPreset } from "../components/KwConfirmDialog/preset";
 import { dialogPreset } from "../components/KwDialog/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
 import { drawerPreset } from "../components/KwDrawer/preset";
@@ -26,6 +27,7 @@ import { selectButtonPreset } from "../components/KwSelectButton/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { tagPreset } from "../components/KwTag/preset";
 import { textareaPreset } from "../components/KwTextarea/preset";
+import { toastPreset } from "../components/KwToast/preset";
 import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
 
@@ -39,6 +41,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   card: cardPreset,
   checkbox: checkboxPreset,
   chip: chipPreset,
+  confirmDialog: confirmDialogPreset,
   dialog: dialogPreset,
   divider: dividerPreset,
   drawer: drawerPreset,
@@ -59,6 +62,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   skeleton: skeletonPreset,
   tag: tagPreset,
   textarea: textareaPreset,
+  toast: toastPreset,
   toggleButton: toggleButtonPreset,
   toggleSwitch: toggleSwitchPreset,
 };

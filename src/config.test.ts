@@ -2,6 +2,8 @@ import { describe, expect, it, vi } from "vitest";
 import { render } from "vitest-browser-vue";
 import { createApp, defineComponent, h, type Plugin } from "vue";
 import PrimeVue from "primevue/config";
+import ConfirmationService from "primevue/confirmationservice";
+import ToastService from "primevue/toastservice";
 import Button from "primevue/button";
 import { KwenzioUI, type KwenzioConfig } from "./config";
 import { usePassThrough } from "./composables/usePassThrough";
@@ -107,5 +109,28 @@ describe("KwenzioUI", () => {
     expect(screen.getByRole("button").element().className).toBe(
       "preset-btn local-btn",
     );
+  });
+
+  it("installs the Toast and Confirmation services", () => {
+    const app = createApp({});
+    app.use(KwenzioUI);
+    expect(app.config.globalProperties.$toast).toBeDefined();
+    expect(app.config.globalProperties.$confirm).toBeDefined();
+  });
+
+  it("keeps the services that the app already has", () => {
+    const app = createApp({});
+    app.use(ToastService).use(ConfirmationService);
+    const { $toast, $confirm } = app.config.globalProperties;
+    app.use(KwenzioUI);
+    expect(app.config.globalProperties.$toast).toBe($toast);
+    expect(app.config.globalProperties.$confirm).toBe($confirm);
+  });
+
+  it("does not install the services with `primevue: false`", () => {
+    const app = createApp({});
+    app.use(KwenzioUI, { primevue: false });
+    expect(app.config.globalProperties.$toast).toBeUndefined();
+    expect(app.config.globalProperties.$confirm).toBeUndefined();
   });
 });

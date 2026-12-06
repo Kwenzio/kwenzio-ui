@@ -3,7 +3,9 @@ import PrimeVue, {
   type PrimeVueConfiguration,
   type PrimeVuePTOptions,
 } from "primevue/config";
+import ConfirmationService from "primevue/confirmationservice";
 import { usePassThrough } from "primevue/passthrough";
+import ToastService from "primevue/toastservice";
 import { primevuePT } from "./theme/primevue";
 
 // global pt options, keyed by component name
@@ -64,10 +66,15 @@ function installPrimeVue(app: App, config: KwenzioConfig) {
 
   if (existing) Object.assign(existing.config, options);
   else app.use(PrimeVue, options);
+
+  // KwToast and KwConfirmDialog need these services. Install each one time only
+  const props = app.config.globalProperties;
+  if (!("$toast" in props)) app.use(ToastService);
+  if (!("$confirm" in props)) app.use(ConfirmationService);
 }
 
 /**
- * Installs PrimeVue unstyled & the global Kwenzio config. 
+ * Installs PrimeVue unstyled, its Toast and Confirmation services & the global Kwenzio config.
  * Do not also call `app.use(PrimeVue)` after it.
  */
 export const KwenzioUI: Plugin<[KwenzioConfig?]> = {
