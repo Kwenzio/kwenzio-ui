@@ -8,6 +8,7 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
 
 ### Added
 
+- A docs page for each component.
 - New tokens in `theme.css`:
   - `kw-on-status`: the text color on a filled status color.
   - `kw-backdrop`: the color behind modals.

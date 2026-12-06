@@ -1,5 +1,5 @@
 import { fileURLToPath, URL } from "node:url";
-import { defineConfig } from "vitepress";
+import { defineConfig, postcssIsolateStyles } from "vitepress";
 import tailwindcss from "@tailwindcss/vite";
 
 const src = (path: string) =>
@@ -24,12 +24,21 @@ export default defineConfig({
       alt: "Kwenzio",
     },
 
-    nav: [{ text: "Guide", link: "/guide/getting-started" }],
+    nav: [
+      { text: "Guide", link: "/guide/getting-started" },
+      { text: "Components", link: "/components/button" },
+    ],
 
     sidebar: [
       {
         text: "Guide",
         items: [{ text: "Getting started", link: "/guide/getting-started" }],
+      },
+      {
+        text: "Components",
+        items: [
+          { text: "Button", link: "/components/button" },
+        ],
       },
     ],
 
@@ -40,6 +49,8 @@ export default defineConfig({
 
   vite: {
     plugins: [tailwindcss()],
+    // VitePress styles (for example `.vp-doc img`) skip `.vp-raw`, so the demos look as in an app
+    css: { postcss: { plugins: [postcssIsolateStyles()] } },
     resolve: {
       alias: [
         { find: /^kwenzio-ui$/, replacement: src("index.ts") },
