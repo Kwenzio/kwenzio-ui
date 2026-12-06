@@ -4,6 +4,19 @@ All notable changes to kwenzio-ui are listed here. The format is based on [Keep 
 
 Until version 1.0, a minor version can have breaking changes. Each breaking change is listed under **Breaking**.
 
+## [Unreleased]
+
+### Added
+
+- New tokens in `theme.css`:
+  - `kw-on-status`: the text color on a filled status color.
+  - `kw-backdrop`: the color behind modals.
+  - `shadow-kw-sm`, `shadow-kw-md` and `shadow-kw-lg`, with a shadow color for each theme.
+
+### Changed
+
+- Light mode: `kw-error` is now `#b42318` (was `#851b1b`), so danger looks different from primary.
+
 ## [0.0.1] - 2026-12-06
 
 The first release.
@@ -17,4 +30,5 @@ The first release.
 - The `kwenzioPT` and `primevuePT` presets. `primevuePT` is empty for now.
 - The Pass Through types: `KwenzioGlobalPT`, `PassThrough`, `PTSection`, `PTAttrs` and `PTContext`.
 
+[Unreleased]: https://github.com/Kwenzio/kwenzio-ui/compare/v0.0.1...HEAD
 [0.0.1]: https://github.com/Kwenzio/kwenzio-ui/releases/tag/v0.0.1
