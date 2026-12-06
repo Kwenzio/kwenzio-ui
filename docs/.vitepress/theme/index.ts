@@ -1,7 +1,9 @@
 import { watch } from "vue";
 import { inBrowser, useData, type Theme } from "vitepress";
-import DefaultTheme from "vitepress/theme";
+// without-fonts: the site uses the brand fonts (fonts.css), not Inter
+import DefaultTheme from "vitepress/theme-without-fonts";
 import { KwenzioUI } from "kwenzio-ui";
+import "./fonts.css";
 import "./style.css";
 
 export default {
