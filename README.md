@@ -2,35 +2,34 @@
 
 **SaaS components for Vue 3, built on PrimeVue in unstyled mode and styled with Tailwind CSS v4.**
 
+**[Documentation](https://ui.kwenzio.com)** · [Getting started](https://ui.kwenzio.com/guide/getting-started) · [Components](#components) · [Contributing](./CONTRIBUTING.md)
+
+> [!WARNING]
+> kwenzio-ui is in early development.
+> Until version 1.0, any minor version (for example 0.2 to 0.3) can have breaking changes. Pin the exact version in your `package.json`.
+
 ---
 
 ## Why kwenzio-ui
 
-Building a SaaS product shouldn't mean rebuilding the same UI foundations over and over again.
+Less time on UI foundations, more time on your product.
 
-While frameworks like PrimeVue provide a solid set of components, building a cohesive product experience still requires significant effort. Styling components, maintaining visual consistency, handling common interaction patterns, and adapting components to your product's design system can quickly become repetitive.
-
-That's why this library exists.
-
-Built on top of PrimeVue's unstyled components, it provides a thoughtfully designed collection of reusable Vue components that help you focus on building your product rather than reinventing its interface.
-
-Our goal is simple: less time building UI foundations, more time building products.
-
-## What You Get
-
-Everything you need to build consistent, polished SaaS interfaces without starting from scratch.
-
-- **Carefully Crafted Components:** A growing collection of reusable Vue components designed for real-world application interfaces.
-- **Consistent Design System:** Unified styling, spacing, typography, and interaction patterns across components.
-- **Flexible Customization:** Make components your own without fighting against predefined styles or rigid design decisions.
-- **Built on PrimeVue:** Leverage the accessibility, interaction logic, and reliability of PrimeVue's unstyled components.
-- **Developer-Friendly APIs:** Intuitive component interfaces that feel natural in Vue applications.
-- **Composable by Design:** Combine components and customize their behavior to fit your application's needs.
-- **SaaS-Ready UI:** Build dashboards, settings pages, forms, data tables, and other common application interfaces faster.
+- **PrimeVue 4 gives the behavior:** keyboard control, focus and ARIA. kwenzio-ui does not change it.
+- **Tailwind CSS v4 gives the styles.** Every internal element takes Pass Through (`pt`) classes, for the whole app or for one instance. The colors, fonts and spacing come from design tokens, in dark mode and light mode.
+- **Everything has the MIT license**
 
 ### Clean-room promise
 
 The equivalents of paid components are written from scratch. They are based on our own designs and on public specifications, such as the [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) and [RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545) (iCalendar). We never read or copy PrimeUI PRO code, PrimeBlocks code or PrimeTek templates. This keeps kwenzio-ui safe to use under the MIT license.
+
+## Components
+
+| Component                          | What it does                                                                       | Status      |
+| ---------------------------------- | ---------------------------------------------------------------------------------- | ----------- |
+| `KwEmptyState`                     | Shows a message when a page or a list has no content, with an icon and actions.    | Available   |
+| Styles for PrimeVue (`primevuePT`) | The Kwenzio look for PrimeVue's own components (for example Button and DataTable). | Not started |
+
+Until `primevuePT` has styles, PrimeVue components have no styles. You can style them with your own `pt` (see [Plugin options](#plugin-options)).
 
 ## Requirements
 
@@ -42,15 +41,33 @@ The equivalents of paid components are written from scratch. They are based on o
 
 kwenzio-ui ships as **ES modules only**, with TypeScript types included. It is tree-shakeable: your bundle gets only the parts that you import.
 
+kwenzio-ui has no runtime dependencies other than the peer dependencies above.
+
+Server-side rendering (SSR) and Nuxt are **not tested yet**.
+
 ## Installation
 
 ```sh
 pnpm add kwenzio-ui primevue vue
 ```
 
-`vue` and `primevue` are **peer dependencies**. kwenzio-ui does not bundle them. It uses the copies that your app already has. Two copies of Vue or PrimeVue in one app make the bundle bigger and break shared state (for example `provide` / `inject`).
+`vue` and `primevue` are **peer dependencies**. kwenzio-ui does not bundle them. It uses the copies that your app already has.
 
 ## Quick start
+
+### 1. Import the theme
+
+Add the kwenzio-ui theme to your Tailwind entry file, after Tailwind:
+
+```css
+/* styles.css */
+@import "tailwindcss";
+@import "kwenzio-ui/theme.css";
+```
+
+Do not skip this step. The theme gives the design tokens, and it tells Tailwind to scan kwenzio-ui for class names. Tailwind does not scan `node_modules` by default, so without this import the components have no styles.
+
+### 2. Install the plugin
 
 Install the `KwenzioUI` plugin. It also installs PrimeVue for you, in **unstyled mode**:
 
@@ -59,7 +76,7 @@ Install the `KwenzioUI` plugin. It also installs PrimeVue for you, in **unstyled
 import { createApp } from "vue";
 import { KwenzioUI } from "kwenzio-ui";
 import App from "./App.vue";
-import "./styles.css"; // your Tailwind entry file
+import "./styles.css"; // the Tailwind entry file from step 1
 
 const app = createApp(App);
 
@@ -68,7 +85,7 @@ app.use(KwenzioUI);
 app.mount("#app");
 ```
 
-`KwenzioUI` applies the Kwenzio styles to PrimeVue components (`primevuePT`) and to Kwenzio components (`kwenzioPT`). Do not call `app.use(PrimeVue)` after `KwenzioUI`. That replaces this setup.
+`KwenzioUI` applies the Kwenzio presets: `primevuePT` for PrimeVue components and `kwenzioPT` for Kwenzio components. Do not call `app.use(PrimeVue)` after `KwenzioUI`. That replaces this setup.
 
 ### Plugin options
 
@@ -142,7 +159,13 @@ The merge uses Vue's own [`mergeProps`](https://vuejs.org/api/render-function.ht
 | `onClick`, `onKeydown`, …                      | **Chained.** All handlers run. A layer cannot remove the component's own behavior. |
 | Any other attribute (for example `aria-label`) | **Last wins.** A local value replaces a global value.                              |
 
-So a local `pt` **adds to** the global style. It does not replace it, and it cannot remove a global class. If two classes conflict (for example `p-8` from the global layer and `p-4` from the local layer), the order of the rules in the CSS file decides which one wins, not the layer order. Use the function form for variants instead of conflicting classes.
+So a later layer **adds to** the earlier layers. It cannot remove a class that an earlier layer gives. You have 3 ways to change a style:
+
+- **Add a class** for a property that the earlier layers do not set. This always works.
+- **Override one class** with Tailwind's important modifier: write `p-4!`, not `p-4`. Without `!`, two conflicting classes (for example `p-8` from the preset and `p-4` from your `pt`) do not follow the layer order. The order of the rules in the CSS file decides which one wins.
+- **Remove all Kwenzio styles** with `unstyled: true`, then write your own (see [Plugin options](#plugin-options)).
+
+For variants, use the [function form](#function-form) instead of conflicting classes.
 
 ### Function form
 
@@ -152,8 +175,9 @@ A section can also be a **function**. It gets the component's `props` and its pu
 app.use(KwenzioUI, {
   pt: {
     emptyState: {
-      root: ({ props }) => ({
-        class: props.compact ? "p-4 gap-2" : "p-8 gap-4",
+      // a smaller title when it is not the main heading
+      title: ({ props }) => ({
+        class: props.headingLevel === 2 ? "text-2xl" : "text-lg",
       }),
     },
   },
@@ -219,17 +243,22 @@ declare module "kwenzio-ui" {
 
 `useKwenzioConfig()` returns the active configuration inside any component `setup`. It returns an empty default when the plugin is not installed.
 
-## Why PrimeVue 4 only
+## Why PrimeVue 4
 
-PrimeVue 4 has the **MIT license**. PrimeVue 5 does not. If kwenzio-ui depended on PrimeVue 5, every user of this MIT library would also get PrimeTek's license terms. For this reason the peer dependency is `primevue@^4.5.0`, and kwenzio-ui does not support PrimeVue 5.
+PrimeVue 4 has the **MIT license**. If kwenzio-ui depended on PrimeVue 5, every user of this MIT library would also get PrimeTek's license terms. For this reason the peer dependency is `primevue@^4.5.0` and kwenzio-ui does not support PrimeVue 5.
 
 kwenzio-ui also does **not** use `@primeuix/themes` or any PrimeVue preset (Aura, Lara, Nora, Material). Unstyled mode does not use them.
+
+### The trade-off and the long-term plan
+
+The long-term plan is to replace PrimeVue parts with our developed components. We will build native kwenzio-ui versions of PrimeVue's components, one component at a time. Each native component will keep the keyboard control, focus and ARIA behavior that PrimeVue gives today.
 
 ## Icons
 
 The icon set is [Lucide](https://lucide.dev), through the [`@lucide/vue`](https://www.npmjs.com/package/@lucide/vue) package (ISC license).
 
-kwenzio-ui does not use PrimeIcons. PrimeIcons 8 does not have the MIT license, and the last MIT version (7.0.0) gets no more updates.
+- **Content icons** come from your slots. kwenzio-ui gives no default content icon.
+- **Control icons** (for example close, chevrons and check) will use `@lucide/vue`, and each one will have a slot for your own icon. No component has a control icon so `@lucide/vue` is not a dependency yet.
 
 ## Development
 
@@ -237,8 +266,6 @@ kwenzio-ui does not use PrimeIcons. PrimeIcons 8 does not have the MIT license, 
 
 - **Node.js 22** or newer (Vite 8 needs it).
 - **A package manager.** **pnpm 12 is recommended.** npm and bun also work.
-  - Only pnpm uses the committed lockfile (`pnpm-lock.yaml`), so only pnpm installs exactly the dependency versions that we test with. npm and bun resolve the versions again and make their own lockfile. Do not commit that file.
-  - Only pnpm reads `pnpm-workspace.yaml`, which blocks install scripts that the project does not need.
   - **Yarn does not work yet.**
   - Use one package manager for each clone. To change, delete `node_modules/` first. The package managers cannot share it.
 
