@@ -70,6 +70,15 @@ export type {
   KwChipSlots,
 } from "./components/KwChip/types";
 
+export { default as KwDialog } from "./components/KwDialog/KwDialog.vue";
+export type {
+  KwDialogProps,
+  KwDialogSection,
+  KwDialogContext,
+  KwDialogPassThrough,
+  KwDialogSlots,
+} from "./components/KwDialog/types";
+
 export { default as KwDivider } from "./components/KwDivider/KwDivider.vue";
 export type {
   KwDividerProps,
@@ -77,6 +86,15 @@ export type {
   KwDividerContext,
   KwDividerPassThrough,
 } from "./components/KwDivider/types";
+
+export { default as KwDrawer } from "./components/KwDrawer/KwDrawer.vue";
+export type {
+  KwDrawerProps,
+  KwDrawerSection,
+  KwDrawerContext,
+  KwDrawerPassThrough,
+  KwDrawerSlots,
+} from "./components/KwDrawer/types";
 
 export { default as KwEmptyState } from "./components/KwEmptyState/KwEmptyState.vue";
 export type {
@@ -149,6 +167,14 @@ export type {
   KwMessageContext,
   KwMessagePassThrough,
 } from "./components/KwMessage/types";
+
+export { default as KwPopover } from "./components/KwPopover/KwPopover.vue";
+export type {
+  KwPopoverProps,
+  KwPopoverSection,
+  KwPopoverContext,
+  KwPopoverPassThrough,
+} from "./components/KwPopover/types";
 
 export { default as KwProgressBar } from "./components/KwProgressBar/KwProgressBar.vue";
 export type {

@@ -6,7 +6,9 @@ import { buttonPreset } from "../components/KwButton/preset";
 import { cardPreset } from "../components/KwCard/preset";
 import { checkboxPreset } from "../components/KwCheckbox/preset";
 import { chipPreset } from "../components/KwChip/preset";
+import { dialogPreset } from "../components/KwDialog/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
+import { drawerPreset } from "../components/KwDrawer/preset";
 import { emptyStatePreset } from "../components/KwEmptyState/preset";
 import { floatLabelPreset } from "../components/KwFloatLabel/preset";
 import { iconFieldPreset } from "../components/KwIconField/preset";
@@ -16,6 +18,7 @@ import { inputNumberPreset } from "../components/KwInputNumber/preset";
 import { inputOtpPreset } from "../components/KwInputOtp/preset";
 import { inputTextPreset } from "../components/KwInputText/preset";
 import { messagePreset } from "../components/KwMessage/preset";
+import { popoverPreset } from "../components/KwPopover/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
 import { progressSpinnerPreset } from "../components/KwProgressSpinner/preset";
 import { radioButtonPreset } from "../components/KwRadioButton/preset";
@@ -36,7 +39,9 @@ export const kwenzioPT: KwenzioGlobalPT = {
   card: cardPreset,
   checkbox: checkboxPreset,
   chip: chipPreset,
+  dialog: dialogPreset,
   divider: dividerPreset,
+  drawer: drawerPreset,
   emptyState: emptyStatePreset,
   floatLabel: floatLabelPreset,
   iconField: iconFieldPreset,
@@ -46,6 +51,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   inputOtp: inputOtpPreset,
   inputText: inputTextPreset,
   message: messagePreset,
+  popover: popoverPreset,
   progressBar: progressBarPreset,
   progressSpinner: progressSpinnerPreset,
   radioButton: radioButtonPreset,
