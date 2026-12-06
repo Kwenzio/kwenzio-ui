@@ -8,11 +8,11 @@ const props = withDefaults(defineProps<KwEmptyStateProps>(), {
 });
 
 const slots = defineSlots<{
-  /** The picture above the title. It has aria-hidden="true" by default. */
+  /** picture above the title. It has aria-hidden="true" by default */
   icon?(): unknown;
-  /** Replaces the `description` prop, for text with links. */
+  /** replaces the `description` prop, for text with links */
   description?(): unknown;
-  /** The buttons below the text. */
+  /** buttons below the text */
   actions?(): unknown;
 }>();
 
