@@ -26,6 +26,7 @@ import { listboxPreset } from "../components/KwListbox/preset";
 import { menuPreset } from "../components/KwMenu/preset";
 import { messagePreset } from "../components/KwMessage/preset";
 import { multiSelectPreset } from "../components/KwMultiSelect/preset";
+import { paginatorPreset } from "../components/KwPaginator/preset";
 import { popoverPreset } from "../components/KwPopover/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
 import { progressSpinnerPreset } from "../components/KwProgressSpinner/preset";
@@ -36,6 +37,7 @@ import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { tagPreset } from "../components/KwTag/preset";
 import { textareaPreset } from "../components/KwTextarea/preset";
 import { tieredMenuPreset } from "../components/KwTieredMenu/preset";
+import { timelinePreset } from "../components/KwTimeline/preset";
 import { toastPreset } from "../components/KwToast/preset";
 import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
@@ -71,6 +73,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   menu: menuPreset,
   message: messagePreset,
   multiSelect: multiSelectPreset,
+  paginator: paginatorPreset,
   popover: popoverPreset,
   progressBar: progressBarPreset,
   progressSpinner: progressSpinnerPreset,
@@ -81,6 +84,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   tag: tagPreset,
   textarea: textareaPreset,
   tieredMenu: tieredMenuPreset,
+  timeline: timelinePreset,
   toast: toastPreset,
   toggleButton: toggleButtonPreset,
   toggleSwitch: toggleSwitchPreset,

@@ -58,6 +58,8 @@ export default mergeConfig(
         "primevue/menu",
         "primevue/tieredmenu",
         "primevue/breadcrumb",
+        "primevue/paginator",
+        "primevue/timeline",
         "@lucide/vue",
         "axe-core",
       ],

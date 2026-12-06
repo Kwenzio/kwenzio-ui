@@ -239,6 +239,14 @@ export type {
   KwMultiSelectSlots,
 } from "./components/KwMultiSelect/types";
 
+export { default as KwPaginator } from "./components/KwPaginator/KwPaginator.vue";
+export type {
+  KwPaginatorProps,
+  KwPaginatorSection,
+  KwPaginatorContext,
+  KwPaginatorPassThrough,
+} from "./components/KwPaginator/types";
+
 export { default as KwPopover } from "./components/KwPopover/KwPopover.vue";
 export type {
   KwPopoverProps,
@@ -320,6 +328,14 @@ export type {
   KwTieredMenuContext,
   KwTieredMenuPassThrough,
 } from "./components/KwTieredMenu/types";
+
+export { default as KwTimeline } from "./components/KwTimeline/KwTimeline.vue";
+export type {
+  KwTimelineProps,
+  KwTimelineSection,
+  KwTimelineContext,
+  KwTimelinePassThrough,
+} from "./components/KwTimeline/types";
 
 export { default as KwToast } from "./components/KwToast/KwToast.vue";
 export type {
