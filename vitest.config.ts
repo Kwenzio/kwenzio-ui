@@ -51,6 +51,7 @@ export default mergeConfig(
         "primevue/toast",
         "primevue/select",
         "primevue/multiselect",
+        "primevue/autocomplete",
         "primevue/listbox",
         "@lucide/vue",
         "axe-core",

@@ -1,4 +1,5 @@
 import type { KwenzioGlobalPT } from "../config";
+import { autoCompletePreset } from "../components/KwAutoComplete/preset";
 import { avatarGroupPreset } from "../components/KwAvatarGroup/preset";
 import { avatarPreset } from "../components/KwAvatar/preset";
 import { badgePreset } from "../components/KwBadge/preset";
@@ -38,6 +39,7 @@ import { tooltipPreset } from "../components/KwTooltip/preset";
 // Kwenzio styles for Kwenzio components, applied through global PT.
 // Each preset lives in its component folder
 export const kwenzioPT: KwenzioGlobalPT = {
+  autoComplete: autoCompletePreset,
   avatar: avatarPreset,
   avatarGroup: avatarGroupPreset,
   badge: badgePreset,

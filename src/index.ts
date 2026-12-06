@@ -12,6 +12,15 @@ export { primevuePT } from "./theme/primevue";
 export { kwenzioPT } from "./theme/kwenzio";
 
 // Components
+export { default as KwAutoComplete } from "./components/KwAutoComplete/KwAutoComplete.vue";
+export type {
+  KwAutoCompleteProps,
+  KwAutoCompleteSection,
+  KwAutoCompleteContext,
+  KwAutoCompletePassThrough,
+  KwAutoCompleteSlots,
+} from "./components/KwAutoComplete/types";
+
 export { default as KwAvatar } from "./components/KwAvatar/KwAvatar.vue";
 export type {
   KwAvatarProps,

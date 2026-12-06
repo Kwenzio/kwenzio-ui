@@ -37,6 +37,7 @@ export default defineConfig({
       {
         text: "Components",
         items: [
+          { text: "AutoComplete", link: "/components/auto-complete" },
           { text: "Avatar", link: "/components/avatar" },
           { text: "AvatarGroup", link: "/components/avatar-group" },
           { text: "Badge", link: "/components/badge" },
