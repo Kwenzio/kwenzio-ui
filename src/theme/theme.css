@@ -141,6 +141,18 @@
   --shadow-kw-sm: var(--kw-shadow-sm); /* raised buttons, cards */
   --shadow-kw-md: var(--kw-shadow-md); /* popovers, menus, select panels */
   --shadow-kw-lg: var(--kw-shadow-lg); /* dialogs, drawers, toasts */
+
+  /* animations */
+  --animate-kw-indeterminate: kw-indeterminate 1.5s ease-in-out infinite; /* progress bar */
+
+  @keyframes kw-indeterminate {
+    from {
+      translate: -100%;
+    }
+    to {
+      translate: 250%;
+    }
+  }
 }
 
 /* light mode set */

@@ -9,11 +9,17 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
 ### Added
 
 - The `KwButton` component, a wrapper around PrimeVue's Button. It takes the PrimeVue props, slots and events, and the Kwenzio `pt`.
+- Wrappers for more PrimeVue components, with the same pattern: `KwAvatar`, `KwAvatarGroup`, `KwBadge`, `KwCard`, `KwChip`, `KwDivider`, `KwMessage`, `KwProgressBar`, `KwProgressSpinner`, `KwSkeleton` and `KwTag`.
+  - The `icon` slot of `KwAvatar`, `KwChip`, `KwMessage` and `KwTag` gives the icon's classes and attributes in its scope.
+  - `KwChip`: the remove icon is a focusable button with a name, and <kbd>Space</kbd> removes the chip. PrimeVue 4.5 hides it from screen readers.
+  - The `badge` of `KwButton` gets the `KwBadge` styles.
 - A docs page for each component.
+- `@lucide/vue` (ISC) as a dependency, for control icons. The Button loading icon, the Chip remove icon and the Message close icon are now Lucide icons. The icon slots and PrimeVue's icon-class props still replace them.
 - New tokens in `theme.css`:
   - `kw-on-status`: the text color on a filled status color.
   - `kw-backdrop`: the color behind modals.
   - `shadow-kw-sm`, `shadow-kw-md` and `shadow-kw-lg`, with a shadow color for each theme.
+  - `animate-kw-indeterminate`: the animation of an indeterminate progress bar.
 
 ### Changed
 
