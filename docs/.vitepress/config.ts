@@ -12,14 +12,27 @@ export default defineConfig({
   lang: "en-US",
   sitemap: { hostname: "https://ui.kwenzio.com" },
 
+  head: [
+    ["link", { rel: "icon", type: "image/png", href: "/kwenzio-icon.png" }],
+  ],
+
   themeConfig: {
+    siteTitle: false,
+    logo: {
+      light: "/kwenzio-wordmark-logo-light.png",
+      dark: "/kwenzio-wordmark-logo-dark.png",
+      alt: "Kwenzio",
+    },
+
     nav: [{ text: "Guide", link: "/guide/getting-started" }],
+
     sidebar: [
       {
         text: "Guide",
         items: [{ text: "Getting started", link: "/guide/getting-started" }],
       },
     ],
+
     socialLinks: [
       { icon: "github", link: "https://github.com/Kwenzio/kwenzio-ui" },
     ],
@@ -28,11 +41,12 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
     resolve: {
-      // use the library source, not dist/. Exact matches only:
-      // a plain "kwenzio-ui" string alias also matches "kwenzio-ui/theme.css"
       alias: [
         { find: /^kwenzio-ui$/, replacement: src("index.ts") },
-        { find: /^kwenzio-ui\/theme\.css$/, replacement: src("theme/theme.css") },
+        {
+          find: /^kwenzio-ui\/theme\.css$/,
+          replacement: src("theme/theme.css"),
+        },
       ],
     },
   },
