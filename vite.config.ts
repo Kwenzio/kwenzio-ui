@@ -8,6 +8,8 @@ const external = [
   /^primevue($|\/)/,
   /^@primevue\//,
   /^@primeuix\//,
+  // a dependency: the user's bundler includes only the icons that are used
+  /^@lucide\/vue($|\/)/,
 ];
 
 // copy the theme CSS into dist/ unchanged, at the same relative path as in src/,
