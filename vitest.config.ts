@@ -39,6 +39,7 @@ export default mergeConfig(
         "primevue/inputotp",
         "primevue/togglebutton",
         "primevue/selectbutton",
+        "primevue/tooltip",
         "primevue/toastservice",
         "primevue/confirmationservice",
         "primevue/usetoast",

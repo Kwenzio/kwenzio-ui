@@ -1,4 +1,4 @@
-import { useKwenzioConfig, type KwenzioComponentName } from "../config";
+import { useKwenzioConfig, type KwenzioComponentName, type KwenzioConfig } from "../config";
 import { kwenzioPT } from "../theme/kwenzio";
 import { mergeSection, type PassThrough, type PTAttrs } from "../utils/pt";
 
@@ -22,7 +22,18 @@ export function usePassThroughMerge<Section extends string, Ctx>(
   name: KwenzioComponentName,
   local: () => PassThrough<Section, Ctx> | undefined,
 ) {
-  const config = useKwenzioConfig();
+  return createPassThroughMerge<Section, Ctx>(useKwenzioConfig(), name, local);
+}
+
+/**
+ * The same merge, with the configuration as an argument. For code that cannot
+ * call `inject()`, for example a directive.
+ */
+export function createPassThroughMerge<Section extends string, Ctx>(
+  config: KwenzioConfig,
+  name: KwenzioComponentName,
+  local: () => PassThrough<Section, Ctx> | undefined,
+) {
   const dataName = toKebab(name);
 
   return function merge(section: Section, ctx: Ctx, internal?: PTAttrs): PTAttrs {

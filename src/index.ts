@@ -268,5 +268,14 @@ export type {
   KwToggleSwitchPassThrough,
 } from "./components/KwToggleSwitch/types";
 
+export { vKwTooltip } from "./components/KwTooltip/vKwTooltip";
+export type {
+  KwTooltipOptions,
+  KwTooltipValue,
+  KwTooltipSection,
+  KwTooltipContext,
+  KwTooltipPassThrough,
+} from "./components/KwTooltip/types";
+
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";

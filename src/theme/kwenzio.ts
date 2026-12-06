@@ -30,6 +30,7 @@ import { textareaPreset } from "../components/KwTextarea/preset";
 import { toastPreset } from "../components/KwToast/preset";
 import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
+import { tooltipPreset } from "../components/KwTooltip/preset";
 
 // Kwenzio styles for Kwenzio components, applied through global PT.
 // Each preset lives in its component folder
@@ -65,4 +66,5 @@ export const kwenzioPT: KwenzioGlobalPT = {
   toast: toastPreset,
   toggleButton: toggleButtonPreset,
   toggleSwitch: toggleSwitchPreset,
+  tooltip: tooltipPreset,
 };

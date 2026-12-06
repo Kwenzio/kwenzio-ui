@@ -67,6 +67,7 @@ export default defineConfig({
           { text: "Toast", link: "/components/toast" },
           { text: "ToggleButton", link: "/components/toggle-button" },
           { text: "ToggleSwitch", link: "/components/toggle-switch" },
+          { text: "Tooltip", link: "/components/tooltip" },
         ],
       },
     ],

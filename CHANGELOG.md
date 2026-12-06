@@ -18,6 +18,14 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - `KwCheckbox` uses Lucide's `Check` and `Minus` icons. `KwInputNumber` uses Lucide's `ChevronUp`, `ChevronDown` and `X` icons.
   - `KwInputOtp`: the root is a `role="group"`, and each input has its number as `aria-label`. PrimeVue gives the inputs no name.
   - `KwInputText`: the type of `autocomplete` is `string`. Vue's exact type is too large for TypeScript to compare (error TS2590).
+- Overlays: `KwPopover`, `KwDialog`, `KwDrawer`, `KwConfirmDialog`, `KwToast` and the `vKwTooltip` directive.
+  - `KwenzioUI` installs PrimeVue's ToastService and ConfirmationService, unless `primevue: false` or the app already has them. `useKwToast()` and `useKwConfirm()` give their methods.
+  - `vKwTooltip` merges the Kwenzio `pt` (global key `tooltip`) in each binding, and then calls PrimeVue's Tooltip.
+  - `KwPopover` exposes PrimeVue's methods: `toggle()`, `show()`, `hide()` and `alignOverlay()`.
+  - The header buttons of `KwDialog`, `KwDrawer` and `KwConfirmDialog` get the `KwButton` styles. Their icons are Lucide's `X`, `Maximize2` and `Minimize2`.
+  - `KwToast` uses Lucide's `Info`, `CircleCheck`, `TriangleAlert`, `CircleX` and `X` icons.
+  - `KwDialog`: the maximize button has the name "Maximize" or "Minimize". PrimeVue gives it no name.
+  - `KwDrawer`: with `header`, the title names the drawer (`aria-labelledby`). PrimeVue does not link them.
 - A docs page for each component.
 - `@lucide/vue` (ISC) as a dependency, for control icons. The Button loading icon, the Chip remove icon and the Message close icon are now Lucide icons. The icon slots and PrimeVue's icon-class props still replace them.
 - New tokens in `theme.css`:
