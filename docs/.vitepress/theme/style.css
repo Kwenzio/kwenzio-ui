@@ -4,3 +4,118 @@
 @import "tailwindcss/utilities.css" layer(utilities);
 
 @import "kwenzio-ui/theme.css";
+
+/* VitePress variables → Kwenzio tokens. One rule for both modes:
+   the tokens change value with data-theme by themselves */
+:root {
+  --vp-font-family-base: var(--font-kw-body);
+  --vp-font-family-mono: var(--font-kw-mono);
+
+  --vp-c-bg: var(--color-kw-bg);
+  --vp-c-bg-alt: var(--color-kw-bg);
+  --vp-c-bg-elv: var(--color-kw-bg);
+  --vp-c-bg-soft: var(--color-kw-surface);
+  /* page background, not surface: code colors need the contrast */
+  --vp-code-block-bg: var(--color-kw-bg);
+
+  --vp-c-text-1: var(--color-kw-fg);
+  --vp-c-text-2: var(--color-kw-fg-muted);
+  --vp-c-text-3: var(--color-kw-fg-muted);
+  --vp-c-divider: var(--color-kw-border);
+  --vp-c-gutter: var(--color-kw-border);
+  --vp-c-border: var(--color-kw-border-strong);
+
+  --vp-c-brand-1: var(--color-kw-link);
+  --vp-c-brand-2: var(--color-kw-primary-hover);
+  --vp-c-brand-3: var(--color-kw-primary);
+  --vp-c-brand-soft: var(--color-kw-surface);
+  --vp-button-brand-text: var(--color-kw-on-primary);
+  --vp-button-brand-hover-text: var(--color-kw-on-primary);
+  --vp-button-brand-active-text: var(--color-kw-on-primary);
+  --vp-button-brand-hover-bg: var(--color-kw-primary-hover);
+  --vp-button-alt-bg: var(--color-kw-surface);
+  --vp-button-alt-text: var(--color-kw-fg);
+  --vp-button-alt-hover-bg: var(--color-kw-border);
+  --vp-button-alt-hover-text: var(--color-kw-fg);
+
+  /* home hero: brand gradient name and a glow behind the icon */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(
+    120deg,
+    var(--color-kw-primary) 30%,
+    var(--color-kw-accent)
+  );
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    var(--color-kw-accent) 50%,
+    var(--color-kw-primary) 50%
+  );
+  --vp-home-hero-image-filter: blur(56px);
+}
+
+/* display font for headings (VitePress class names: check after upgrades) */
+.VPHero .name,
+.VPHero .text,
+.VPFeature .title,
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  font-family: var(--font-kw-display);
+}
+
+.VPHero .image-bg {
+  opacity: 0.35;
+}
+
+/* hero type for Unbounded: VitePress sizes it for a narrow font,
+   so a wide font breaks the heading into too many lines */
+.VPHero .name,
+.VPHero .text {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance; /* no single word alone on the last line */
+}
+
+.VPHero .tagline {
+  font-size: 1.0625rem;
+}
+
+@media (min-width: 40rem) {
+  .VPHero .name,
+  .VPHero .text {
+    font-size: 2.5rem;
+  }
+
+  .VPHero .tagline {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 60rem) {
+  .VPHero .name,
+  .VPHero .text {
+    font-size: 3rem;
+  }
+
+  .VPHero .tagline {
+    font-size: 1.25rem;
+  }
+}
+
+/* feature cards: a token border, so they stand out in both modes */
+.VPFeature {
+  border-color: var(--color-kw-border);
+}
+
+/* 3 cards in a row only from 960px, where the hero has 2 columns too:
+   at tablet width they are too narrow for their text */
+@media (min-width: 48rem) and (max-width: 59.99rem) {
+  .VPFeatures .item.grid-6 {
+    width: 50%;
+  }
+}
+
+.vp-doc div[class*="language-"] {
+  border: 1px solid var(--color-kw-border);
+}
