@@ -53,6 +53,8 @@ export default mergeConfig(
         "primevue/multiselect",
         "primevue/autocomplete",
         "primevue/listbox",
+        "primevue/datepicker",
+        "primevue/fileupload",
         "@lucide/vue",
         "axe-core",
       ],

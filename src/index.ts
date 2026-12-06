@@ -88,6 +88,15 @@ export type {
 } from "./components/KwConfirmDialog/types";
 export { useKwConfirm, type KwConfirmMethods } from "./components/KwConfirmDialog/useKwConfirm";
 
+export { default as KwDatePicker } from "./components/KwDatePicker/KwDatePicker.vue";
+export type {
+  KwDatePickerProps,
+  KwDatePickerSection,
+  KwDatePickerContext,
+  KwDatePickerPassThrough,
+  KwDatePickerSlots,
+} from "./components/KwDatePicker/types";
+
 export { default as KwDialog } from "./components/KwDialog/KwDialog.vue";
 export type {
   KwDialogProps,
@@ -121,6 +130,15 @@ export type {
   KwEmptyStateContext,
   KwEmptyStatePassThrough,
 } from "./components/KwEmptyState/types";
+
+export { default as KwFileUpload } from "./components/KwFileUpload/KwFileUpload.vue";
+export type {
+  KwFileUploadProps,
+  KwFileUploadSection,
+  KwFileUploadContext,
+  KwFileUploadPassThrough,
+  KwFileUploadSlots,
+} from "./components/KwFileUpload/types";
 
 export { default as KwFloatLabel } from "./components/KwFloatLabel/KwFloatLabel.vue";
 export type {

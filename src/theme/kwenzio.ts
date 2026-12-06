@@ -8,10 +8,12 @@ import { cardPreset } from "../components/KwCard/preset";
 import { checkboxPreset } from "../components/KwCheckbox/preset";
 import { chipPreset } from "../components/KwChip/preset";
 import { confirmDialogPreset } from "../components/KwConfirmDialog/preset";
+import { datePickerPreset } from "../components/KwDatePicker/preset";
 import { dialogPreset } from "../components/KwDialog/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
 import { drawerPreset } from "../components/KwDrawer/preset";
 import { emptyStatePreset } from "../components/KwEmptyState/preset";
+import { fileUploadPreset } from "../components/KwFileUpload/preset";
 import { floatLabelPreset } from "../components/KwFloatLabel/preset";
 import { iconFieldPreset } from "../components/KwIconField/preset";
 import { iftaLabelPreset } from "../components/KwIftaLabel/preset";
@@ -48,10 +50,12 @@ export const kwenzioPT: KwenzioGlobalPT = {
   checkbox: checkboxPreset,
   chip: chipPreset,
   confirmDialog: confirmDialogPreset,
+  datePicker: datePickerPreset,
   dialog: dialogPreset,
   divider: dividerPreset,
   drawer: drawerPreset,
   emptyState: emptyStatePreset,
+  fileUpload: fileUploadPreset,
   floatLabel: floatLabelPreset,
   iconField: iconFieldPreset,
   iftaLabel: iftaLabelPreset,

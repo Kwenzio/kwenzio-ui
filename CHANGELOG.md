@@ -26,6 +26,13 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - `KwToast` uses Lucide's `Info`, `CircleCheck`, `TriangleAlert`, `CircleX` and `X` icons.
   - `KwDialog`: the maximize button has the name "Maximize" or "Minimize". PrimeVue gives it no name.
   - `KwDrawer`: with `header`, the title names the drawer (`aria-labelledby`). PrimeVue does not link them.
+- List and picker wrappers: `KwSelect`, `KwMultiSelect`, `KwAutoComplete`, `KwListbox`, `KwDatePicker` and `KwFileUpload`.
+  - The inner inputs, search fields, checkboxes, chips, buttons, badges, progress bars and messages get the styles of their Kwenzio wrappers, and the global `pt` with their keys.
+  - The control icons are Lucide icons, for example `ChevronDown`, `X`, `Search`, `Calendar`, `Check` and `Plus`. The icon slots get the icon's classes and attributes in their scope.
+  - The search field of `KwSelect`, `KwMultiSelect` and `KwListbox` gets the name from `filterPlaceholder`, or "Search". PrimeVue gives it no name.
+  - `KwMultiSelect`: the checkbox in each option has `aria-hidden="true"`, because the option already has `aria-selected`. The X of a chip removes the value.
+  - `KwAutoComplete`: the dropdown button gets the name "Show options". PrimeVue gives it no name. A chip that has the focus (<kbd>←</kbd> <kbd>→</kbd>) shows a focus ring.
+  - `KwFileUpload`: the file input has the `hidden` attribute. The remove button gets the name "Remove", and the progress bar the name "Upload progress". The image preview is decorative (`alt=""`).
 - A docs page for each component.
 - `@lucide/vue` (ISC) as a dependency, for control icons. The Button loading icon, the Chip remove icon and the Message close icon are now Lucide icons. The icon slots and PrimeVue's icon-class props still replace them.
 - New tokens in `theme.css`:
