@@ -46,6 +46,15 @@ export type {
   KwBadgePassThrough,
 } from "./components/KwBadge/types";
 
+export { default as KwBreadcrumb } from "./components/KwBreadcrumb/KwBreadcrumb.vue";
+export type {
+  KwBreadcrumbProps,
+  KwBreadcrumbSection,
+  KwBreadcrumbContext,
+  KwBreadcrumbPassThrough,
+  KwBreadcrumbSlots,
+} from "./components/KwBreadcrumb/types";
+
 export { default as KwButton } from "./components/KwButton/KwButton.vue";
 export type {
   KwButtonProps,
@@ -205,6 +214,14 @@ export type {
   KwListboxSlots,
 } from "./components/KwListbox/types";
 
+export { default as KwMenu } from "./components/KwMenu/KwMenu.vue";
+export type {
+  KwMenuProps,
+  KwMenuSection,
+  KwMenuContext,
+  KwMenuPassThrough,
+} from "./components/KwMenu/types";
+
 export { default as KwMessage } from "./components/KwMessage/KwMessage.vue";
 export type {
   KwMessageProps,
@@ -295,6 +312,14 @@ export type {
   KwTextareaContext,
   KwTextareaPassThrough,
 } from "./components/KwTextarea/types";
+
+export { default as KwTieredMenu } from "./components/KwTieredMenu/KwTieredMenu.vue";
+export type {
+  KwTieredMenuProps,
+  KwTieredMenuSection,
+  KwTieredMenuContext,
+  KwTieredMenuPassThrough,
+} from "./components/KwTieredMenu/types";
 
 export { default as KwToast } from "./components/KwToast/KwToast.vue";
 export type {

@@ -3,6 +3,7 @@ import { autoCompletePreset } from "../components/KwAutoComplete/preset";
 import { avatarGroupPreset } from "../components/KwAvatarGroup/preset";
 import { avatarPreset } from "../components/KwAvatar/preset";
 import { badgePreset } from "../components/KwBadge/preset";
+import { breadcrumbPreset } from "../components/KwBreadcrumb/preset";
 import { buttonPreset } from "../components/KwButton/preset";
 import { cardPreset } from "../components/KwCard/preset";
 import { checkboxPreset } from "../components/KwCheckbox/preset";
@@ -22,6 +23,7 @@ import { inputNumberPreset } from "../components/KwInputNumber/preset";
 import { inputOtpPreset } from "../components/KwInputOtp/preset";
 import { inputTextPreset } from "../components/KwInputText/preset";
 import { listboxPreset } from "../components/KwListbox/preset";
+import { menuPreset } from "../components/KwMenu/preset";
 import { messagePreset } from "../components/KwMessage/preset";
 import { multiSelectPreset } from "../components/KwMultiSelect/preset";
 import { popoverPreset } from "../components/KwPopover/preset";
@@ -33,6 +35,7 @@ import { selectPreset } from "../components/KwSelect/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { tagPreset } from "../components/KwTag/preset";
 import { textareaPreset } from "../components/KwTextarea/preset";
+import { tieredMenuPreset } from "../components/KwTieredMenu/preset";
 import { toastPreset } from "../components/KwToast/preset";
 import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
@@ -45,6 +48,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   avatar: avatarPreset,
   avatarGroup: avatarGroupPreset,
   badge: badgePreset,
+  breadcrumb: breadcrumbPreset,
   button: buttonPreset,
   card: cardPreset,
   checkbox: checkboxPreset,
@@ -64,6 +68,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   inputOtp: inputOtpPreset,
   inputText: inputTextPreset,
   listbox: listboxPreset,
+  menu: menuPreset,
   message: messagePreset,
   multiSelect: multiSelectPreset,
   popover: popoverPreset,
@@ -75,6 +80,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   skeleton: skeletonPreset,
   tag: tagPreset,
   textarea: textareaPreset,
+  tieredMenu: tieredMenuPreset,
   toast: toastPreset,
   toggleButton: toggleButtonPreset,
   toggleSwitch: toggleSwitchPreset,
