@@ -12,7 +12,9 @@ export interface KwButtonProps
 }
 
 /** elements `pt` can style. The names are PrimeVue's */
-export type KwButtonSection = "root" | "loadingIcon" | "icon" | "label";
+export const buttonSections = ["root", "loadingIcon", "icon", "label"] as const;
+
+export type KwButtonSection = (typeof buttonSections)[number];
 
 /** context for function-form `pt`: PrimeVue's resolved props and its state */
 export type KwButtonContext = PTContext<ButtonProps, ButtonContext>;
