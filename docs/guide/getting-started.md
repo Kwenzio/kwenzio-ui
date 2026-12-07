@@ -2,11 +2,33 @@
 
 ## Install
 
-```sh
-pnpm add kwenzio-ui primevue vue
+Your app must already use Vue 3.5 and Tailwind CSS v4. Then add kwenzio-ui:
+
+::: code-group
+
+```sh [pnpm]
+pnpm add kwenzio-ui
 ```
 
-`vue` and `primevue` are peer dependencies. Use PrimeVue 4, not PrimeVue 5.
+```sh [npm]
+npm install kwenzio-ui
+```
+
+```sh [bun]
+bun add kwenzio-ui
+```
+
+```sh [yarn]
+yarn add kwenzio-ui primevue@^4.5.0
+```
+
+:::
+
+`vue` and `primevue` are peer dependencies. pnpm, npm and bun install PrimeVue 4 for you, if your app does not have it. Yarn does not install peer dependencies, so the Yarn command adds PrimeVue too.
+
+::: warning
+If you add PrimeVue yourself, write `primevue@^4.5.0`. A plain `primevue` installs PrimeVue 5, which kwenzio-ui does not support.
+:::
 
 ## Add the styles
 

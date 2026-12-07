@@ -4,7 +4,7 @@
 
 **SaaS components for Vue 3, built on PrimeVue in unstyled mode and styled with Tailwind CSS v4.**
 
-**[Documentation](https://ui.kwenzio.com)** · [Getting started](https://ui.kwenzio.com/guide/getting-started) · [Components](#components) · [Contributing](./CONTRIBUTING.md)
+**[Documentation](https://ui.kwenzio.com)** · [Getting started](https://ui.kwenzio.com/guide/getting-started) · [Components](https://ui.kwenzio.com/components/button) · [Contributing](./CONTRIBUTING.md)
 
 > [!WARNING]
 > kwenzio-ui is in early development.
@@ -30,22 +30,29 @@ Components unavailable in the MIT licensed PrimeVue are written from scratch. Th
 | Package                                 | Version                     | Note                                                                                       |
 | --------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------ |
 | [Vue](https://vuejs.org)                | 3.5 or newer                | Peer dependency.                                                                           |
-| [PrimeVue](https://primevue.org)        | **4.5 or newer, but not 5** | Peer dependency. Always in unstyled mode. See [Why PrimeVue 4 only](#why-primevue-4-only). |
+| [PrimeVue](https://primevue.org)        | **4.5 or newer, but not 5** | Peer dependency. Always in unstyled mode. See [Why PrimeVue 4 only](#why-primevue-4). |
 | [Tailwind CSS](https://tailwindcss.com) | 4                           | Your app must use Tailwind. All styles are Tailwind classes.                               |
 
 kwenzio-ui ships as **ES modules only**, with TypeScript types included. It is tree-shakeable: your bundle gets only the parts that you import.
 
-kwenzio-ui has no runtime dependencies other than the peer dependencies above.
+kwenzio-ui has one runtime dependency, [`@lucide/vue`](https://lucide.dev) (ISC), for the control icons. Your bundle gets only the icons that the components use.
 
 Server-side rendering (SSR) and Nuxt are **not tested yet**.
 
 ## Installation
 
+Your app must already use Vue 3.5 and Tailwind CSS v4. Then add kwenzio-ui:
+
 ```sh
-pnpm add kwenzio-ui primevue vue
+pnpm add kwenzio-ui
+# or
+npm install kwenzio-ui
+# or
+bun add kwenzio-ui
 ```
 
-`vue` and `primevue` are **peer dependencies**. kwenzio-ui does not bundle them. It uses the copies that your app already has.
+> [!IMPORTANT]
+> If you add PrimeVue yourself, write `primevue@^4.5.0`. A plain `primevue` installs PrimeVue 5, which kwenzio-ui does not support.
 
 ## Quick start
 
