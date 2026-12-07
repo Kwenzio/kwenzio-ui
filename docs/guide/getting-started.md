@@ -26,10 +26,6 @@ yarn add kwenzio-ui primevue@^4.5.0
 
 `vue` and `primevue` are peer dependencies. pnpm, npm and bun install PrimeVue 4 for you, if your app does not have it. Yarn does not install peer dependencies, so the Yarn command adds PrimeVue too.
 
-::: warning
-If you add PrimeVue yourself, write `primevue@^4.5.0`. A plain `primevue` installs PrimeVue 5, which kwenzio-ui does not support.
-:::
-
 ## Add the styles
 
 Your app must use Tailwind CSS v4. Import the Kwenzio theme after Tailwind:
