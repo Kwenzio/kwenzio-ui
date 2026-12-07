@@ -82,7 +82,7 @@ The icons are Lucide's `ChevronDown`, `X`, `LoaderCircle` and `Search`. To use o
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the field. In the open list with `filter`, moves focus to the search field. Without it, selects the focused option and closes the list. |
+| <kbd>Tab</kbd> | Moves focus to the field. The field shows a focus ring. In the open list with `filter`, moves focus to the search field. Without it, selects the focused option and closes the list. |
 | <kbd>↓</kbd> <kbd>↑</kbd> | Opens the list. In the list, moves to the next or previous option. |
 | <kbd>Alt</kbd> + <kbd>↑</kbd> | Selects the focused option and closes the list. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Opens the list. In the list, selects the focused option and closes the list. |

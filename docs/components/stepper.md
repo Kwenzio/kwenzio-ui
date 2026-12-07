@@ -122,7 +122,7 @@ Put each `KwStep` and its `KwStepPanel` in a `KwStepItem`. The panel opens below
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next step button, or into the panel. |
+| <kbd>Tab</kbd> | Moves focus to the next step button, or into the panel. A focus ring shows on the step button. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Goes to the focused step. |
 
 - The name of a step button is the number and the title with no space, for example "1Account". This comes from PrimeVue.

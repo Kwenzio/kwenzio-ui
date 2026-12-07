@@ -96,7 +96,7 @@ The root is a `<nav>`. Each part is a `<button>` with a name from the PrimeVue l
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next button or field. |
+| <kbd>Tab</kbd> | Moves focus to the next button or field. A focus ring shows. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Activates the focused button. |
 
 - To change the button names, for example for another language, set `locale.aria` in the PrimeVue configuration.

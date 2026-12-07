@@ -74,7 +74,7 @@ The icons are Lucide's `ChevronUp`, `ChevronDown` and `X`. To use other icons, g
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the field. The buttons are not in the Tab order. |
+| <kbd>Tab</kbd> | Moves focus to the field. A focus ring shows. The buttons are not in the Tab order. |
 | <kbd>↑</kbd> <kbd>↓</kbd> | Makes the value larger or smaller by `step`. |
 | <kbd>Home</kbd> <kbd>End</kbd> | Sets the value to `min` or `max`, if they are set. |
 

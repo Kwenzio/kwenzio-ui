@@ -78,7 +78,7 @@ The list is a `<ul role="listbox">` that gets the focus. With `multiple`, it has
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the list. |
+| <kbd>Tab</kbd> | Moves focus to the list. The box shows a focus ring. |
 | <kbd>↓</kbd> <kbd>↑</kbd> | Moves to the next or previous option. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Selects the focused option. With `multiple`, adds or removes it. |
 | <kbd>Shift</kbd> + <kbd>↓</kbd> <kbd>↑</kbd> | With `multiple`, selects the options from the start option to the focused option. |

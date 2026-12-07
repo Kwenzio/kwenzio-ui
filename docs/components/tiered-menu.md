@@ -68,7 +68,7 @@ The root list is a `<ul role="menubar">` with `aria-orientation="vertical"`. A s
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the menu. In a popup, closes the menu. |
+| <kbd>Tab</kbd> | Moves focus to the menu. The focused item has a fill. In a popup, closes the menu. |
 | <kbd>↓</kbd> <kbd>↑</kbd> | Moves to the next or previous item. |
 | <kbd>→</kbd> | Opens the submenu of the focused item, and moves to its first item. |
 | <kbd>←</kbd> | Closes the submenu, and moves back to its item. |

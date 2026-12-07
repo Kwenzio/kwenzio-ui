@@ -80,7 +80,7 @@ The close button uses Lucide's `X` icon. To use another icon, give the `closeico
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next element in the drawer. The focus stays in the drawer. |
+| <kbd>Tab</kbd> | Moves focus to the next element in the drawer. The focus stays in the drawer. The close button shows a focus ring. |
 | <kbd>Shift</kbd> + <kbd>Tab</kbd> | Moves focus to the previous element in the drawer. |
 | <kbd>Escape</kbd> | Closes the drawer. `:close-on-escape="false"` stops this. |
 

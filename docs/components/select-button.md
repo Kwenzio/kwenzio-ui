@@ -52,7 +52,7 @@ For a list of objects, use `option-label`, `option-value` and `option-disabled`.
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next option. |
+| <kbd>Tab</kbd> | Moves focus to the next option. A focus ring shows. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Selects the option with focus, or turns it off. |
 
 - Give the group a name with `aria-labelledby`.

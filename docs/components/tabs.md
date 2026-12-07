@@ -100,7 +100,7 @@ import { KwTab, KwTabList, KwTabPanel, KwTabPanels, KwTabs } from "kwenzio-ui";
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the selected tab, then into the panel. |
+| <kbd>Tab</kbd> | Moves focus to the selected tab, then into the panel. A focus ring shows inside the tab, and around the panel. |
 | <kbd>→</kbd>, <kbd>←</kbd> | Moves focus to the next or the previous tab. |
 | <kbd>Home</kbd>, <kbd>End</kbd> | Moves focus to the first or the last tab. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Selects the focused tab. |

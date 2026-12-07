@@ -60,7 +60,7 @@ import { KwInputOtp } from "kwenzio-ui";
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next field. |
+| <kbd>Tab</kbd> | Moves focus to the next field. A focus ring shows. |
 | <kbd>←</kbd> <kbd>→</kbd> | Moves focus to the previous or next field. |
 | <kbd>Backspace</kbd> | Deletes the character. In an empty field, moves focus to the previous field. |
 

@@ -88,7 +88,7 @@ Kwenzio gives no default icon. Give the `icon` slot, or the `icon` option with a
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next button. The focus stays in the dialog. |
+| <kbd>Tab</kbd> | Moves focus to the next button. A focus ring shows. The focus stays in the dialog. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Clicks the button with the focus. |
 | <kbd>Escape</kbd> | Closes the dialog, with no answer. |
 

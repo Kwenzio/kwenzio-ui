@@ -94,7 +94,7 @@ The close and maximize buttons use Lucide's `X`, `Maximize2` and `Minimize2` ico
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next element in the dialog. The focus stays in the dialog. |
+| <kbd>Tab</kbd> | Moves focus to the next element in the dialog. The focus stays in the dialog. The header buttons show a focus ring. |
 | <kbd>Shift</kbd> + <kbd>Tab</kbd> | Moves focus to the previous element in the dialog. |
 | <kbd>Escape</kbd> | Closes the dialog. `:close-on-escape="false"` stops this. |
 

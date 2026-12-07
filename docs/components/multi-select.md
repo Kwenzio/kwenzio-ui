@@ -77,7 +77,7 @@ The icons are Lucide's `ChevronDown`, `X`, `LoaderCircle`, `Search` and `Check`.
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the field. In the open list, moves focus into the panel: the "select all" checkbox, then the search field. |
+| <kbd>Tab</kbd> | Moves focus to the field. The field shows a focus ring. In the open list, moves focus into the panel: the "select all" checkbox, then the search field. |
 | <kbd>↓</kbd> <kbd>↑</kbd> | Opens the list. In the list, moves to the next or previous option. |
 | <kbd>Shift</kbd> + <kbd>↓</kbd> <kbd>↑</kbd> | Selects the options from the start option to the focused option. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Opens the list. In the list, selects or clears the focused option. The list stays open. |

@@ -68,7 +68,7 @@ The file `<input>` has the `hidden` attribute. The Choose button opens it.
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next button. |
+| <kbd>Tab</kbd> | Moves focus to the next button. A focus ring shows. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Clicks the button with the focus. On Choose, opens the file dialog of the browser. |
 
 - Drag and drop works only with a pointer. A keyboard user chooses the files with the Choose button.

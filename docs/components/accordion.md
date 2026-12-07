@@ -111,7 +111,7 @@ Each `KwAccordionHeader` is a `<button>` with `aria-expanded` and `aria-controls
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next header, or into the open content. |
+| <kbd>Tab</kbd> | Moves focus to the next header, or into the open content. A focus ring shows on the header. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Opens or closes the focused panel. |
 | <kbd>↓</kbd>, <kbd>↑</kbd> | Moves focus to the next or the previous header. |
 | <kbd>Home</kbd>, <kbd>End</kbd> | Moves focus to the first or the last header. |

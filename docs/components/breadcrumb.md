@@ -71,7 +71,7 @@ The root is a `<nav>` with an ordered list. Its default name is "Breadcrumb". Gi
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the next link. |
+| <kbd>Tab</kbd> | Moves focus to the next link. A focus ring shows. |
 | <kbd>Enter</kbd> | Opens the focused link. |
 
 - The separators have `aria-hidden="true"`.

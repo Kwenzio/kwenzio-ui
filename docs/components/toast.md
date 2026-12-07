@@ -70,7 +70,7 @@ Each message is a `<div>` with `role="alert"`, `aria-live="assertive"` and `aria
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the close button of a message. |
+| <kbd>Tab</kbd> | Moves focus to the close button of a message. A focus ring shows. |
 | <kbd>Enter</kbd>, <kbd>Space</kbd> | Removes the message. |
 
 - A screen reader reads the message immediately, and stops what it reads now. Show a toast only after a user action.

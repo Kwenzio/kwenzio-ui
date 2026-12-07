@@ -69,7 +69,7 @@ Give all radio buttons of a group the same `name` and `v-model`. Each one has it
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus into the group, to the selected radio button. |
+| <kbd>Tab</kbd> | Moves focus into the group, to the selected radio button. The box shows a focus ring. |
 | <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> | Selects the previous or next radio button. |
 | <kbd>Space</kbd> | Selects the radio button with focus. |
 

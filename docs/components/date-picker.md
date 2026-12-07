@@ -103,7 +103,7 @@ The field is an `<input>` with `aria-haspopup="dialog"`. The calendar is a `<div
 | Key | Action |
 | --- | --- |
 | <kbd>↓</kbd> | In the field, opens the calendar. |
-| <kbd>Tab</kbd> | Moves focus between the buttons in the header, the days and the button bar. |
+| <kbd>Tab</kbd> | Moves focus between the buttons in the header, the days and the button bar. Each one shows a focus ring. |
 | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> | In the days, moves to the previous or next day, or week. |
 | <kbd>Home</kbd> <kbd>End</kbd> | Moves to the first or last day of the week. |
 | <kbd>Page Up</kbd> <kbd>Page Down</kbd> | Moves to the previous or next month. With <kbd>Shift</kbd>, moves a year. |

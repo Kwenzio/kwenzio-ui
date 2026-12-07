@@ -92,7 +92,7 @@ The icons are Lucide's `ChevronDown`, `X` and `LoaderCircle`. To use other icons
 
 | Key | Action |
 | --- | --- |
-| <kbd>Tab</kbd> | Moves focus to the field, then to the dropdown button. |
+| <kbd>Tab</kbd> | Moves focus to the field, then to the dropdown button. Each one shows a focus ring. |
 | <kbd>↓</kbd> <kbd>↑</kbd> | In the open list, moves to the next or previous suggestion. |
 | <kbd>Enter</kbd> | Selects the focused suggestion and closes the list. |
 | <kbd>Escape</kbd> | Closes the list. |
