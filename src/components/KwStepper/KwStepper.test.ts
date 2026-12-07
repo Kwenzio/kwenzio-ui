@@ -83,6 +83,14 @@ describe("KwStepper", () => {
     expect(screen.getByRole("tabpanel").element().textContent).toContain("Account form");
   });
 
+  it("shows the focus ring on the step button", async () => {
+    const screen = await renderStepper();
+    await userEvent.tab();
+    const step = stepRoots(kwRoot(screen.container, "stepper"))[0];
+    await expect.poll(() => step.contains(document.activeElement)).toBe(true);
+    expect((document.activeElement as HTMLElement).className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderStepper();
     // PrimeVue's root is the tablist, and the panels are inside it

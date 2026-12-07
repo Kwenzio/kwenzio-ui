@@ -55,6 +55,15 @@ describe("KwCheckbox", () => {
     await expect.element(screen.getByRole("checkbox", { name: "Off" })).toBeDisabled();
   });
 
+  it("shows the focus ring on the box when the input has keyboard focus", async () => {
+    const screen = await renderKw(KwCheckbox, { "aria-label": "Terms", binary: true });
+    await userEvent.tab();
+    await expect.element(screen.getByRole("checkbox", { name: "Terms" })).toHaveFocus();
+    const root = kwRoot(screen.container, "checkbox");
+    expect(kwSection(root, "input")?.className).toContain("peer");
+    expect(kwSection(root, "box")?.className).toContain("peer-focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwCheckbox, { "aria-label": "Terms", binary: true, modelValue: true, invalid: true });
     await expectNoAxeViolations(screen.container);

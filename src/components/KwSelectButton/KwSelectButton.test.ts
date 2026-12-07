@@ -39,6 +39,15 @@ describe("KwSelectButton", () => {
     expect(screen.container.querySelectorAll("em")).toHaveLength(2);
   });
 
+  it("gives each option the focus ring of KwToggleButton, above its neighbor", async () => {
+    const screen = await renderKw(KwSelectButton, { options, "aria-label": "Billing" });
+    await userEvent.tab();
+    const monthly = screen.getByRole("button", { name: "Monthly" });
+    await expect.element(monthly).toHaveFocus();
+    expect(monthly.element().className).toContain("focus-visible:outline-kw-focus");
+    expect(kwRoot(screen.container, "select-button").className).toContain("[&>button:focus-visible]:z-1");
+  });
+
   it("has no axe violations", async () => {
     const screen = await render(
       { setup: () => () => [h("span", { id: "billing" }, "Billing"), h(KwSelectButton, { options, modelValue: "Yearly", "aria-labelledby": "billing" })] },

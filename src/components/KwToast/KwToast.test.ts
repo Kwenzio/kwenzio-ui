@@ -56,6 +56,15 @@ describe("KwToast", () => {
     await expect.poll(message).toBeNull();
   });
 
+  it("shows the focus ring on the close button", async () => {
+    await renderKw(demo({ severity: "info", summary: "Hello" }));
+    await expect.poll(message).not.toBeNull();
+    const close = section("closeButton")!;
+    close.focus();
+    expect(document.activeElement).toBe(close);
+    expect(close.className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(demo({ severity: "warn", summary: "Low storage", detail: "Delete old files." }));
     await expect.poll(message).not.toBeNull();

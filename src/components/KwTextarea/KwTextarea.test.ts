@@ -32,6 +32,13 @@ describe("KwTextarea", () => {
     expect(kwRoot(screen.container, "textarea").getAttribute("data-p")).toContain("invalid");
   });
 
+  it("is focusable with Tab and gets the focus ring class", async () => {
+    const screen = await renderKw(KwTextarea, { "aria-label": "Note" });
+    await userEvent.tab();
+    await expect.element(screen.getByRole("textbox", { name: "Note" })).toHaveFocus();
+    expect(kwRoot(screen.container, "textarea").className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwTextarea, { "aria-label": "Note" });
     await expectNoAxeViolations(screen.container);

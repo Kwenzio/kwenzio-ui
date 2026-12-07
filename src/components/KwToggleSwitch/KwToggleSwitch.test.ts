@@ -36,6 +36,15 @@ describe("KwToggleSwitch", () => {
     expect(screen.container.querySelector(".my-handle")?.textContent).toBe("on");
   });
 
+  it("shows the focus ring on the slider when the input has keyboard focus", async () => {
+    const screen = await renderKw(KwToggleSwitch, { "aria-label": "Alerts" });
+    await userEvent.tab();
+    await expect.element(screen.getByRole("switch", { name: "Alerts" })).toHaveFocus();
+    const root = kwRoot(screen.container, "toggle-switch");
+    expect(kwSection(root, "input")?.className).toContain("peer");
+    expect(kwSection(root, "slider")?.className).toContain("peer-focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwToggleSwitch, { "aria-label": "Alerts", invalid: true });
     await expectNoAxeViolations(screen.container);

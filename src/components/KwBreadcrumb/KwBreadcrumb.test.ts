@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { userEvent } from "vitest/browser";
 import { h } from "vue";
 import { expectNoAxeViolations } from "../../test/axe";
 import { kwRoot, renderKw } from "../../test/render";
@@ -30,6 +31,14 @@ describe("KwBreadcrumb", () => {
     expect(screen.getByRole("navigation", { name: "You are here" }).element()).toBeTruthy();
     // the slot gets the separatorIcon attributes in its scope
     expect(screen.getByTestId("sep").first().element().getAttribute("data-kw-section")).toBe("separatorIcon");
+  });
+
+  it("shows the focus ring on the item links", async () => {
+    const screen = await renderKw(KwBreadcrumb, { home, model });
+    await userEvent.tab();
+    const link = screen.getByRole("link").first();
+    await expect.element(link).toHaveFocus();
+    expect(link.element().className).toContain("focus-visible:outline-kw-focus");
   });
 
   it("has no axe violations", async () => {

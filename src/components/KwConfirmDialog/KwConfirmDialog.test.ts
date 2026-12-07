@@ -49,6 +49,15 @@ describe("KwConfirmDialog", () => {
     await expect.poll(dialog).toBeNull();
   });
 
+  it("shows the focus ring on the footer buttons", async () => {
+    const screen = await renderKw(demo(vi.fn(), vi.fn()));
+    await screen.getByRole("button", { name: "Delete" }).click();
+    const yes = screen.getByRole("button", { name: "Yes" });
+    await expect.element(yes).toHaveFocus();
+    expect(yes.element().className).toContain("focus-visible:outline-kw-focus");
+    expect(screen.getByRole("button", { name: "No" }).element().className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(demo(vi.fn(), vi.fn()));
     await screen.getByRole("button", { name: "Delete" }).click();

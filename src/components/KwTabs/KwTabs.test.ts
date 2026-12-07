@@ -70,6 +70,20 @@ describe("KwTabs", () => {
     await expect.poll(() => slot.getByTestId("mine").element().getAttribute("aria-hidden")).toBe("true");
   });
 
+  it("shows the focus ring on the tab and on the panel", async () => {
+    const screen = await renderTabs();
+    await userEvent.tab();
+    const tab = screen.getByRole("tab", { name: "Overview" });
+    await expect.element(tab).toHaveFocus();
+    // inside the tab: the scrolling list does not clip it
+    expect(tab.element().className).toContain("focus-visible:-outline-offset-2");
+    expect(tab.element().className).toContain("focus-visible:outline-kw-focus");
+    await userEvent.tab();
+    const panel = screen.getByRole("tabpanel");
+    await expect.element(panel).toHaveFocus();
+    expect(panel.element().className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderTabs();
     await expectNoAxeViolations(kwRoot(screen.container, "tabs"));

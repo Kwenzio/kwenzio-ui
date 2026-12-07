@@ -57,6 +57,14 @@ describe("KwDialog", () => {
     expect(section("headerActions")!.querySelector(".lucide")).toBeNull();
   });
 
+  it("moves the focus inside, and the close button has the focus ring", async () => {
+    await renderKw(KwDialog, { visible: true, header: "Edit" }, slots);
+    await expect.poll(dialog).not.toBeNull();
+    await expect.poll(() => dialog()?.contains(document.activeElement)).toBe(true);
+    const close = section("headerActions")!.querySelector("button")!;
+    expect(close.className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     await renderKw(KwDialog, { visible: true, modal: true, header: "Edit profile", maximizable: true }, slots);
     await expect.poll(dialog).not.toBeNull();

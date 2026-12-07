@@ -50,6 +50,14 @@ describe("KwTieredMenu", () => {
     await expect.poll(() => document.querySelector('[data-kw-name="tiered-menu"]')?.className).toContain("shadow-kw-md");
   });
 
+  it("fills the focused item: the list has the focus, not the item", async () => {
+    const screen = await renderKw(KwTieredMenu, { model, "aria-label": "Main" });
+    await userEvent.tab();
+    await expect.poll(() => document.activeElement?.getAttribute("role")).toBe("menubar");
+    const content = screen.container.querySelector<HTMLElement>('[data-kw-section="itemContent"]')!;
+    await expect.poll(() => content.className).toContain("bg-kw-surface");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwTieredMenu, { model, "aria-label": "Main" });
     // PrimeVue puts aria-level on each menuitem. ARIA allows it only on some roles

@@ -69,6 +69,14 @@ describe("KwAccordion", () => {
     expect(kwRoot(prop.container, "accordion").querySelector("span.my-icon")).toBeTruthy();
   });
 
+  it("shows the focus ring on the header button", async () => {
+    const screen = await renderAccordion();
+    await userEvent.tab();
+    const header = screen.getByRole("button", { name: "Plans" });
+    await expect.element(header).toHaveFocus();
+    expect(header.element().className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderAccordion();
     await expectNoAxeViolations(kwRoot(screen.container, "accordion"));

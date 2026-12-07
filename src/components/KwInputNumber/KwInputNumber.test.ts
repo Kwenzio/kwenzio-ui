@@ -55,6 +55,13 @@ describe("KwInputNumber", () => {
     expect(value.value).toBeNull();
   });
 
+  it("gives the inner input the focus ring of KwInputText", async () => {
+    const screen = await renderKw(KwInputNumber, { "aria-label": "Seats" });
+    await userEvent.tab();
+    await expect.element(screen.getByRole("spinbutton", { name: "Seats" })).toHaveFocus();
+    expect(kwRoot(screen.container, "input-text").className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwInputNumber, { "aria-label": "Seats", showButtons: true, modelValue: 1 });
     await expectNoAxeViolations(screen.container);

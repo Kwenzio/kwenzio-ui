@@ -47,6 +47,15 @@ describe("KwPaginator", () => {
     expect(input.className).toContain("w-16");
   });
 
+  it("shows the focus ring on the page buttons", async () => {
+    const screen = await renderKw(KwPaginator, base);
+    const page = pageButtons(kwRoot(screen.container, "paginator"))[0];
+    // first and previous are disabled on page 1, so Tab goes to page 1
+    await userEvent.tab();
+    expect(document.activeElement).toBe(page);
+    expect(page.className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwPaginator, { ...base, rowsPerPageOptions: [10, 20] });
     await expectNoAxeViolations(kwRoot(screen.container, "paginator"));

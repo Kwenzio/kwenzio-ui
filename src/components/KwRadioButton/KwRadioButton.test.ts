@@ -40,6 +40,15 @@ describe("KwRadioButton", () => {
     await expect.element(screen.getByRole("radio", { name: "Off" })).toBeDisabled();
   });
 
+  it("shows the focus ring on the box when the input has keyboard focus", async () => {
+    const screen = await renderKw(KwRadioButton, { "aria-label": "Pro", value: "pro" });
+    await userEvent.tab();
+    await expect.element(screen.getByRole("radio", { name: "Pro" })).toHaveFocus();
+    const root = kwRoot(screen.container, "radio-button");
+    expect(kwSection(root, "input")?.className).toContain("peer");
+    expect(kwSection(root, "box")?.className).toContain("peer-focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await render(group(ref("pro")), { global: { plugins: [KwenzioUI] } });
     await expectNoAxeViolations(screen.container);

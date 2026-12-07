@@ -58,6 +58,13 @@ describe("KwListbox", () => {
     expect(slot.getByTestId("mine").element().getAttribute("data-kw-section")).toBe("filterIcon");
   });
 
+  it("shows the focus ring on the box when the list has keyboard focus", async () => {
+    const screen = await renderKw(KwListbox, { options, "aria-label": "City" });
+    await userEvent.tab();
+    await expect.poll(() => document.activeElement?.getAttribute("role")).toBe("listbox");
+    expect(kwRoot(screen.container, "listbox").className).toContain("has-[[role=listbox]:focus-visible]:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwListbox, { options, filter: true, modelValue: "Lagos", "aria-label": "City" });
     // PrimeVue's focus guards: aria-hidden spans with tabindex, which move the focus on

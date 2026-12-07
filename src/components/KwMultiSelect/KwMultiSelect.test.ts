@@ -89,6 +89,13 @@ describe("KwMultiSelect", () => {
     expect(screen.container.querySelector(".lucide")).toBeNull();
   });
 
+  it("shows the focus ring on the field when the combobox has keyboard focus", async () => {
+    const screen = await renderKw(KwMultiSelect, { options, "aria-label": "Cities" });
+    await userEvent.tab();
+    await expect.element(screen.getByRole("combobox", { name: "Cities" })).toHaveFocus();
+    expect(kwRoot(screen.container, "multi-select").className).toContain("has-[:focus-visible]:outline-kw-focus");
+  });
+
   it("has no axe violations, closed and open", async () => {
     const screen = await renderKw(KwMultiSelect, { options, filter: true, display: "chip", modelValue: ["Lagos"], "aria-label": "Cities" });
     await expectNoAxeViolations(screen.container);

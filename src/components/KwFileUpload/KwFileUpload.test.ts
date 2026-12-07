@@ -70,6 +70,14 @@ describe("KwFileUpload", () => {
     expect(screen.getByTestId("mine").element().getAttribute("data-kw-section")).toBe("icon");
   });
 
+  it("shows the focus ring on the choose button", async () => {
+    const screen = await renderKw(KwFileUpload, { name: "files" }, empty);
+    await userEvent.tab();
+    const chooseButton = screen.getByRole("button", { name: "Choose" });
+    await expect.element(chooseButton).toHaveFocus();
+    expect(chooseButton.element().className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations, empty and with files", async () => {
     const screen = await renderKw(KwFileUpload, { name: "files", multiple: true }, empty);
     await expectNoAxeViolations(screen.container);

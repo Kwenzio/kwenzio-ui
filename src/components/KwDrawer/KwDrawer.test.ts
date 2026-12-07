@@ -28,6 +28,14 @@ describe("KwDrawer", () => {
     expect(onUpdate).toHaveBeenCalledWith(false);
   });
 
+  it("moves the focus inside, and the close button has the focus ring", async () => {
+    await renderKw(KwDrawer, { visible: true, header: "Filters" }, slots);
+    await expect.poll(drawer).not.toBeNull();
+    await expect.poll(() => drawer()?.contains(document.activeElement)).toBe(true);
+    const close = drawer()!.querySelector<HTMLElement>('button[aria-label="Close"]')!;
+    expect(close.className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     await renderKw(KwDrawer, { visible: true, header: "Filters" }, slots);
     await expect.poll(drawer).not.toBeNull();

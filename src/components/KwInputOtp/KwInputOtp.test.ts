@@ -43,6 +43,14 @@ describe("KwInputOtp", () => {
     await expect.element(group.getByRole("textbox", { name: "6", exact: true })).toBeInTheDocument();
   });
 
+  it("gives each input the focus ring of KwInputText", async () => {
+    const screen = await renderKw(KwInputOtp, {});
+    await userEvent.tab();
+    const inputs = screen.container.querySelectorAll("input");
+    expect(document.activeElement).toBe(inputs[0]);
+    for (const input of inputs) expect(input.className).toContain("focus-visible:outline-kw-focus");
+  });
+
   it("has no axe violations", async () => {
     const screen = await renderKw(KwInputOtp, { "aria-label": "Verification code", modelValue: "12" });
     await expectNoAxeViolations(screen.container);
