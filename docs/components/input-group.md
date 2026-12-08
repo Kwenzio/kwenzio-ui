@@ -87,8 +87,10 @@ Each part has a `pt` prop with one section, `root`. The roots have `data-kw-name
 | `KwInputGroupAddon` | `root` | The addon box. |
 
 ```vue
-<KwInputGroupAddon :pt="{ root: { class: 'bg-kw-primary text-kw-on-primary' } }">@</KwInputGroupAddon>
+<KwInputGroupAddon :pt="{ root: { class: 'bg-kw-primary! text-kw-on-primary! border-kw-primary!' } }">@</KwInputGroupAddon>
 ```
+
+The `!` modifier makes your class win over the Kwenzio class for the same CSS property. Without it, the order in Tailwind's CSS file decides.
 
 To style every group in your app, use the global `pt` with the keys `inputGroup` and `inputGroupAddon`.
 

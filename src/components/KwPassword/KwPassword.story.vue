@@ -40,7 +40,7 @@ const password = ref("");
           v-model="password"
           aria-label="Password"
           toggle-mask
-          :pt="{ meterLabel: { class: 'data-[p~=strong]:bg-kw-accent' }, maskIcon: { class: 'text-kw-primary' } }"
+          :pt="{ meterLabel: { class: 'data-[p~=strong]:bg-kw-accent!' }, maskIcon: { class: 'text-kw-primary!' } }"
         />
       </div>
     </Variant>

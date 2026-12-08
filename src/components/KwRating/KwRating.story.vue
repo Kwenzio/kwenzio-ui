@@ -36,7 +36,7 @@ const stars = ref(3);
 
     <Variant title="Pass Through">
       <div :class="box">
-        <KwRating v-model="stars" :pt="{ option: { class: 'data-[p~=active]:text-kw-warning' } }" />
+        <KwRating v-model="stars" :pt="{ option: { class: 'data-[p~=active]:text-kw-warning!' } }" />
       </div>
     </Variant>
 

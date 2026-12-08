@@ -118,8 +118,10 @@ Use `pt` to add classes or attributes to each part. Each part has a `data-kw-sec
 | `hiddenAccesible` | The hidden live region. (PrimeVue spells the name this way.) |
 
 ```vue
-<KwPassword :pt="{ meterLabel: { class: 'data-[p~=strong]:bg-kw-accent' } }" />
+<KwPassword :pt="{ meterLabel: { class: 'data-[p~=strong]:bg-kw-accent!' } }" />
 ```
+
+The `!` modifier makes your class win over the Kwenzio class for the same CSS property. Without it, the order in Tailwind's CSS file decides.
 
 To style every password field in your app, use the global `pt` with the key `password`. To style its input, use the key `inputText`.
 

@@ -38,7 +38,7 @@ const price = ref([20, 80]);
         <KwSlider
           v-model="volume"
           aria-label="Volume"
-          :pt="{ range: { class: 'bg-kw-accent' }, handle: { class: 'border-kw-accent' } }"
+          :pt="{ range: { class: 'bg-kw-accent!' }, handle: { class: 'border-kw-accent!' } }"
         />
       </div>
     </Variant>

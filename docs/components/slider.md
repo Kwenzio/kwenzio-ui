@@ -97,8 +97,10 @@ Use `pt` to add classes or attributes to each part. Each part has a `data-kw-sec
 | `endHandler` | The second handle, in range mode. |
 
 ```vue
-<KwSlider v-model="volume" :pt="{ range: { class: 'bg-kw-accent' }, handle: { class: 'border-kw-accent' } }" />
+<KwSlider v-model="volume" :pt="{ range: { class: 'bg-kw-accent!' }, handle: { class: 'border-kw-accent!' } }" />
 ```
+
+The `!` modifier makes your class win over the Kwenzio class for the same CSS property. Without it, the order in Tailwind's CSS file decides.
 
 To style every slider in your app, use the global `pt` with the key `slider`.
 

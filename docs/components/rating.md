@@ -97,8 +97,10 @@ Use `pt` to add classes or attributes to each part. Each part has a `data-kw-sec
 | `hiddenOptionInput` | The radio input. |
 
 ```vue
-<KwRating v-model="stars" :pt="{ option: { class: 'data-[p~=active]:text-kw-warning' } }" />
+<KwRating v-model="stars" :pt="{ option: { class: 'data-[p~=active]:text-kw-warning!' } }" />
 ```
+
+The `!` modifier makes your class win over the Kwenzio class for the same CSS property. Without it, the order in Tailwind's CSS file decides.
 
 To style every rating in your app, use the global `pt` with the key `rating`.
 

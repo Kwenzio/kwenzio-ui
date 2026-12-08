@@ -44,7 +44,7 @@ const box = "flex max-w-md flex-col gap-kw-3 bg-kw-bg p-kw-4 font-kw-body text-k
     <Variant title="Pass Through">
       <div :class="box">
         <KwInputGroup>
-          <KwInputGroupAddon :pt="{ root: { class: 'bg-kw-primary text-kw-on-primary border-kw-primary' } }">@</KwInputGroupAddon>
+          <KwInputGroupAddon :pt="{ root: { class: 'bg-kw-primary! text-kw-on-primary! border-kw-primary!' } }">@</KwInputGroupAddon>
           <KwInputText aria-label="Username" placeholder="Username" />
         </KwInputGroup>
       </div>
