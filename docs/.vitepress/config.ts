@@ -90,16 +90,22 @@ export default defineConfig({
             ],
           },
           {
-            text: "Display",
+            text: "Panel & layout",
             collapsed: false,
             items: [
               { text: "Accordion", link: "/components/accordion" },
+              { text: "Card", link: "/components/card" },
+              { text: "Divider", link: "/components/divider" },
+            ],
+          },
+          {
+            text: "Display",
+            collapsed: false,
+            items: [
               { text: "Avatar", link: "/components/avatar" },
               { text: "AvatarGroup", link: "/components/avatar-group" },
               { text: "Badge", link: "/components/badge" },
-              { text: "Card", link: "/components/card" },
               { text: "Chip", link: "/components/chip" },
-              { text: "Divider", link: "/components/divider" },
               { text: "ProgressBar", link: "/components/progress-bar" },
               { text: "ProgressSpinner", link: "/components/progress-spinner" },
               { text: "Skeleton", link: "/components/skeleton" },
