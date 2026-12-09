@@ -102,6 +102,9 @@ export default defineConfig({
               { text: "Accordion", link: "/components/accordion" },
               { text: "Card", link: "/components/card" },
               { text: "Divider", link: "/components/divider" },
+              { text: "Fieldset", link: "/components/fieldset" },
+              { text: "Panel", link: "/components/panel" },
+              { text: "Toolbar", link: "/components/toolbar" },
             ],
           },
           {
