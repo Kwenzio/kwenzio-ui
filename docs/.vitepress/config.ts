@@ -115,6 +115,7 @@ export default defineConfig({
               { text: "AvatarGroup", link: "/components/avatar-group" },
               { text: "Badge", link: "/components/badge" },
               { text: "Chip", link: "/components/chip" },
+              { text: "MeterGroup", link: "/components/meter-group" },
               { text: "ProgressBar", link: "/components/progress-bar" },
               { text: "ProgressSpinner", link: "/components/progress-spinner" },
               { text: "Skeleton", link: "/components/skeleton" },
