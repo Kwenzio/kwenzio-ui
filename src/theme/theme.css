@@ -25,6 +25,11 @@
   --kw-error-icon-color: #ff7a7a;
   --kw-shadow-color: #0a0a1a99; /* shadows */
   --kw-backdrop-color: #0a0a1ab3; /* modal backdrop */
+  --kw-chart-1-color: #d97a4e; /* chart series, in this order */
+  --kw-chart-2-color: #6f7fe6;
+  --kw-chart-3-color: #b89a2c;
+  --kw-chart-4-color: #e36ca5;
+  --kw-chart-5-color: #8a5ad6;
 
   /* typography */
   --kw-unbounded-font:
@@ -105,6 +110,13 @@
   /* overlays */
   --color-kw-backdrop: var(--kw-backdrop-color); /* behind modals */
 
+  /* charts: series colors, used in order */
+  --color-kw-chart-1: var(--kw-chart-1-color);
+  --color-kw-chart-2: var(--kw-chart-2-color);
+  --color-kw-chart-3: var(--kw-chart-3-color);
+  --color-kw-chart-4: var(--kw-chart-4-color);
+  --color-kw-chart-5: var(--kw-chart-5-color);
+
   /* font families */
   --font-kw-display: var(--kw-unbounded-font); /* headings */
   --font-kw-body: var(--kw-manrope-font);
@@ -179,6 +191,11 @@
     --kw-error-icon-color: #c62828;
     --kw-shadow-color: #2c2c5426;
     --kw-backdrop-color: #2c2c5466;
+    --kw-chart-1-color: #b8562a;
+    --kw-chart-2-color: #4a55b8;
+    --kw-chart-3-color: #8a6d10;
+    --kw-chart-4-color: #c2488a;
+    --kw-chart-5-color: #6b3fb0;
   }
 }
 
@@ -205,4 +222,9 @@
   --kw-error-icon-color: #c62828;
   --kw-shadow-color: #2c2c5426;
   --kw-backdrop-color: #2c2c5466;
+  --kw-chart-1-color: #b8562a;
+  --kw-chart-2-color: #4a55b8;
+  --kw-chart-3-color: #8a6d10;
+  --kw-chart-4-color: #c2488a;
+  --kw-chart-5-color: #6b3fb0;
 }

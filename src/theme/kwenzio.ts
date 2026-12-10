@@ -30,6 +30,7 @@ import { inputTextPreset } from "../components/KwInputText/preset";
 import { listboxPreset } from "../components/KwListbox/preset";
 import { menuPreset } from "../components/KwMenu/preset";
 import { messagePreset } from "../components/KwMessage/preset";
+import { meterGroupPreset } from "../components/KwMeterGroup/preset";
 import { multiSelectPreset } from "../components/KwMultiSelect/preset";
 import { paginatorPreset } from "../components/KwPaginator/preset";
 import { panelPreset } from "../components/KwPanel/preset";
@@ -93,6 +94,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   listbox: listboxPreset,
   menu: menuPreset,
   message: messagePreset,
+  meterGroup: meterGroupPreset,
   multiSelect: multiSelectPreset,
   paginator: paginatorPreset,
   panel: panelPreset,

@@ -304,6 +304,14 @@ export type {
   KwMessagePassThrough,
 } from "./components/KwMessage/types";
 
+export { default as KwMeterGroup } from "./components/KwMeterGroup/KwMeterGroup.vue";
+export type {
+  KwMeterGroupProps,
+  KwMeterGroupSection,
+  KwMeterGroupContext,
+  KwMeterGroupPassThrough,
+} from "./components/KwMeterGroup/types";
+
 export { default as KwMultiSelect } from "./components/KwMultiSelect/KwMultiSelect.vue";
 export type {
   KwMultiSelectProps,

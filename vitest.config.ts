@@ -85,6 +85,7 @@ export default mergeConfig(
         "primevue/panel",
         "primevue/fieldset",
         "primevue/toolbar",
+        "primevue/metergroup",
         "@lucide/vue",
         "axe-core",
       ],
