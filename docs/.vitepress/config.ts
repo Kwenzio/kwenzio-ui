@@ -104,6 +104,7 @@ export default defineConfig({
               { text: "Divider", link: "/components/divider" },
               { text: "Fieldset", link: "/components/fieldset" },
               { text: "Panel", link: "/components/panel" },
+              { text: "Splitter", link: "/components/splitter" },
               { text: "Toolbar", link: "/components/toolbar" },
             ],
           },
