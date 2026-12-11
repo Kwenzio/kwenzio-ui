@@ -44,6 +44,7 @@ import { selectPreset } from "../components/KwSelect/preset";
 import { selectButtonPreset } from "../components/KwSelectButton/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { sliderPreset } from "../components/KwSlider/preset";
+import { splitterPanelPreset, splitterPreset } from "../components/KwSplitter/preset";
 import { stepItemPreset, stepListPreset, stepPanelPreset, stepPanelsPreset, stepperPreset, stepPreset } from "../components/KwStepper/preset";
 import { tabListPreset, tabPanelPreset, tabPanelsPreset, tabPreset, tabsPreset } from "../components/KwTabs/preset";
 import { tagPreset } from "../components/KwTag/preset";
@@ -108,6 +109,8 @@ export const kwenzioPT: KwenzioGlobalPT = {
   selectButton: selectButtonPreset,
   skeleton: skeletonPreset,
   slider: sliderPreset,
+  splitter: splitterPreset,
+  splitterPanel: splitterPanelPreset,
   step: stepPreset,
   stepItem: stepItemPreset,
   stepList: stepListPreset,

@@ -419,6 +419,19 @@ export type {
   KwSliderPassThrough,
 } from "./components/KwSlider/types";
 
+export { default as KwSplitter } from "./components/KwSplitter/KwSplitter.vue";
+export { default as KwSplitterPanel } from "./components/KwSplitter/KwSplitterPanel.vue";
+export type {
+  KwSplitterProps,
+  KwSplitterSection,
+  KwSplitterContext,
+  KwSplitterPassThrough,
+  KwSplitterPanelProps,
+  KwSplitterPanelSection,
+  KwSplitterPanelContext,
+  KwSplitterPanelPassThrough,
+} from "./components/KwSplitter/types";
+
 export { default as KwStep } from "./components/KwStepper/KwStep.vue";
 export type {
   KwStepProps,
