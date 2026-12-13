@@ -21,6 +21,7 @@ import { floatLabelPreset } from "../components/KwFloatLabel/preset";
 import { fluidPreset } from "../components/KwFluid/preset";
 import { iconFieldPreset } from "../components/KwIconField/preset";
 import { iftaLabelPreset } from "../components/KwIftaLabel/preset";
+import { inplacePreset } from "../components/KwInplace/preset";
 import { inputGroupAddonPreset, inputGroupPreset } from "../components/KwInputGroup/preset";
 import { inputIconPreset } from "../components/KwInputIcon/preset";
 import { inputMaskPreset } from "../components/KwInputMask/preset";
@@ -85,6 +86,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   fluid: fluidPreset,
   iconField: iconFieldPreset,
   iftaLabel: iftaLabelPreset,
+  inplace: inplacePreset,
   inputGroup: inputGroupPreset,
   inputGroupAddon: inputGroupAddonPreset,
   inputIcon: inputIconPreset,

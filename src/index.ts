@@ -223,6 +223,14 @@ export type {
   KwIftaLabelPassThrough,
 } from "./components/KwIftaLabel/types";
 
+export { default as KwInplace } from "./components/KwInplace/KwInplace.vue";
+export type {
+  KwInplaceProps,
+  KwInplaceSection,
+  KwInplaceContext,
+  KwInplacePassThrough,
+} from "./components/KwInplace/types";
+
 export { default as KwInputGroup } from "./components/KwInputGroup/KwInputGroup.vue";
 export type {
   KwInputGroupProps,

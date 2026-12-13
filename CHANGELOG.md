@@ -24,6 +24,10 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - `KwSplitterPanel` has the Vue name `SplitterPanel`, because PrimeVue's Splitter finds its panels by that name.
   - `KwSplitter` handles the arrow keys itself. In PrimeVue 4.5.5, they move the gutter by 1 pixel with 2 panels, and in the wrong direction with 3 or more. The keys follow RTL, and <kbd>Home</kbd> and <kbd>End</kbd> go to the smallest and the largest size.
   - The gutter handle has the name "Resize panels", `aria-valuemin="0"`, `aria-valuemax="100"`, its own `aria-valuenow` on each gutter, and the correct `aria-orientation`.
+- The `KwInplace` wrapper.
+  - <kbd>Space</kbd> also opens the display, and <kbd>Escape</kbd> closes the content. PrimeVue 4.5.5 opens it only with <kbd>Enter</kbd> and has no <kbd>Escape</kbd>.
+  - When the content opens, the focus goes to its first field. In PrimeVue 4.5.5, the focus goes to the page.
+  - A disabled display is not in the Tab order and has `aria-disabled="true"`.
 - New tokens in `theme.css`: `kw-chart-1` to `kw-chart-5`, the series colors for charts and meters. Use them in this order. Each pair that can touch, chart-5 next to chart-1 included, stays distinct for red-green colorblind users.
 
 ## [0.0.2] - 2026-12-06
