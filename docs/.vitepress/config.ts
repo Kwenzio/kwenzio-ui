@@ -124,6 +124,7 @@ export default defineConfig({
               { text: "Skeleton", link: "/components/skeleton" },
               { text: "Tag", link: "/components/tag" },
               { text: "Timeline", link: "/components/timeline" },
+              { text: "Tree", link: "/components/tree" },
             ],
           },
         ],
