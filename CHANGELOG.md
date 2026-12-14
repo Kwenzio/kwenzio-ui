@@ -28,6 +28,9 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - <kbd>Space</kbd> also opens the display, and <kbd>Escape</kbd> closes the content. PrimeVue 4.5.5 opens it only with <kbd>Enter</kbd> and has no <kbd>Escape</kbd>.
   - When the content opens, the focus goes to its first field. In PrimeVue 4.5.5, the focus goes to the page.
   - A disabled display is not in the Tab order and has `aria-disabled="true"`.
+- The `KwDataView` wrapper.
+  - Its paginator gets the `KwPaginator` styles and the global `paginator` pt. It is PrimeVue's own paginator, so its page icons are PrimeVue's, not Lucide, and they have no slots. They flip in RTL.
+  - With `paginatorPosition="both"`, the 2 paginator landmarks are named "Pagination, top" and "Pagination, bottom". The text comes from the new PrimeVue locale keys `aria.paginationTop` and `aria.paginationBottom`. PrimeVue 4.5.5 gives them no name.
 - New tokens in `theme.css`: `kw-chart-1` to `kw-chart-5`, the series colors for charts and meters. Use them in this order. Each pair that can touch, chart-5 next to chart-1 included, stays distinct for red-green colorblind users.
 
 ## [0.0.2] - 2026-12-06

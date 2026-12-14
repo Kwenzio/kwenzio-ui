@@ -89,6 +89,7 @@ export default mergeConfig(
         "primevue/splitter",
         "primevue/splitterpanel",
         "primevue/inplace",
+        "primevue/dataview",
         "@lucide/vue",
         "axe-core",
       ],

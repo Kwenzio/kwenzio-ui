@@ -130,6 +130,14 @@ export type {
 } from "./components/KwConfirmDialog/types";
 export { useKwConfirm, type KwConfirmMethods } from "./components/KwConfirmDialog/useKwConfirm";
 
+export { default as KwDataView } from "./components/KwDataView/KwDataView.vue";
+export type {
+  KwDataViewProps,
+  KwDataViewSection,
+  KwDataViewContext,
+  KwDataViewPassThrough,
+} from "./components/KwDataView/types";
+
 export { default as KwDatePicker } from "./components/KwDatePicker/KwDatePicker.vue";
 export type {
   KwDatePickerProps,

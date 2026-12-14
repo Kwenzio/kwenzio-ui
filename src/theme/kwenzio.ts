@@ -10,6 +10,7 @@ import { cardPreset } from "../components/KwCard/preset";
 import { checkboxPreset } from "../components/KwCheckbox/preset";
 import { chipPreset } from "../components/KwChip/preset";
 import { confirmDialogPreset } from "../components/KwConfirmDialog/preset";
+import { dataViewPreset } from "../components/KwDataView/preset";
 import { datePickerPreset } from "../components/KwDatePicker/preset";
 import { dialogPreset } from "../components/KwDialog/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
@@ -75,6 +76,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   checkbox: checkboxPreset,
   chip: chipPreset,
   confirmDialog: confirmDialogPreset,
+  dataView: dataViewPreset,
   datePicker: datePickerPreset,
   dialog: dialogPreset,
   divider: dividerPreset,
