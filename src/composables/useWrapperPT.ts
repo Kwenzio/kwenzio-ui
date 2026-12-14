@@ -19,8 +19,9 @@ export function useWrapperPT<Section extends string, Props, State>(
   name: KwenzioComponentName,
   local: () => PassThrough<Section, PTContext<Props, State>> | undefined,
   sections: readonly Section[],
-  // attributes the wrapper adds before all PT layers, for example a fix for ARIA
-  internal: Partial<Record<Section, () => PTAttrs>> = {},
+  // attributes the wrapper adds before all PT layers, for example a fix for ARIA.
+  // They get PrimeVue's options, for example the context of a Tree node
+  internal: Partial<Record<Section, (options: PrimeVuePTOptions<Props, State>) => PTAttrs>> = {},
 ): Record<Section, (options: PrimeVuePTOptions<Props, State>) => PTAttrs> {
   const merge = usePassThroughMerge<Section, PTContext<Props, State>>(name, local);
   const pt = {} as Record<Section, (options: PrimeVuePTOptions<Props, State>) => PTAttrs>;
@@ -33,7 +34,7 @@ export function useWrapperPT<Section extends string, Props, State>(
           // our context has one `state`: both, merged
           state: { ...options.state, ...options.context } as State,
         },
-        internal[section]?.(),
+        internal[section]?.(options),
       );
   }
   return pt;

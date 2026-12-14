@@ -58,6 +58,7 @@ import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
 import { toolbarPreset } from "../components/KwToolbar/preset";
 import { tooltipPreset } from "../components/KwTooltip/preset";
+import { treePreset } from "../components/KwTree/preset";
 
 // Kwenzio styles for Kwenzio components, applied through global PT.
 // Each preset lives in its component folder
@@ -135,4 +136,5 @@ export const kwenzioPT: KwenzioGlobalPT = {
   toggleSwitch: toggleSwitchPreset,
   toolbar: toolbarPreset,
   tooltip: tooltipPreset,
+  tree: treePreset,
 };

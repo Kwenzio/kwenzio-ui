@@ -613,5 +613,14 @@ export type {
   KwTooltipPassThrough,
 } from "./components/KwTooltip/types";
 
+export { default as KwTree } from "./components/KwTree/KwTree.vue";
+export type {
+  KwTreeProps,
+  KwTreeSection,
+  KwTreeContext,
+  KwTreePassThrough,
+  KwTreeSlots,
+} from "./components/KwTree/types";
+
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";

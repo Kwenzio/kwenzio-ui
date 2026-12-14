@@ -88,6 +88,7 @@ export default mergeConfig(
         "primevue/metergroup",
         "primevue/splitter",
         "primevue/splitterpanel",
+        "primevue/tree",
         "primevue/inplace",
         "primevue/dataview",
         "@lucide/vue",
