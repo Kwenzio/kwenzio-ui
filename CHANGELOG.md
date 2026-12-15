@@ -6,6 +6,16 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
 
 ## [Unreleased]
 
+### Added
+
+- Form wrappers: `KwPassword`, `KwInputMask`, `KwSlider`, `KwRating`, `KwFluid`, and the group `KwInputGroup` (`KwInputGroupAddon`).
+  - The inputs in `KwPassword` and `KwInputMask` get the `KwInputText` styles.
+  - `KwPassword` uses Lucide's `Eye`, `EyeOff` and `X` icons. `KwRating` uses Lucide's `Star`.
+  - `KwPassword`: the show-password icon is a focusable button with `aria-pressed` and a name. <kbd>Enter</kbd> and <kbd>Space</kbd> press it, and the focus stays on it. PrimeVue 4.5.5 gives it only a click handler.
+  - `KwPassword`: the name of that button comes from the new PrimeVue locale key `aria.showPassword`, or "Show password".
+  - `KwPassword`: the type of `autocomplete` is `string`, as on `KwInputText`.
+  - `KwSlider`: a disabled handle is not in the Tab order and has `aria-disabled="true"`. In PrimeVue 4.5.5, its arrow keys still change the value.
+
 ## [0.0.2] - 2026-12-06
 
 ### Added

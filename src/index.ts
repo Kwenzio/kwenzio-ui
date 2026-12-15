@@ -190,6 +190,14 @@ export type {
   KwFloatLabelPassThrough,
 } from "./components/KwFloatLabel/types";
 
+export { default as KwFluid } from "./components/KwFluid/KwFluid.vue";
+export type {
+  KwFluidProps,
+  KwFluidSection,
+  KwFluidContext,
+  KwFluidPassThrough,
+} from "./components/KwFluid/types";
+
 export { default as KwIconField } from "./components/KwIconField/KwIconField.vue";
 export type {
   KwIconFieldProps,
@@ -206,6 +214,22 @@ export type {
   KwIftaLabelPassThrough,
 } from "./components/KwIftaLabel/types";
 
+export { default as KwInputGroup } from "./components/KwInputGroup/KwInputGroup.vue";
+export type {
+  KwInputGroupProps,
+  KwInputGroupSection,
+  KwInputGroupContext,
+  KwInputGroupPassThrough,
+} from "./components/KwInputGroup/types";
+
+export { default as KwInputGroupAddon } from "./components/KwInputGroup/KwInputGroupAddon.vue";
+export type {
+  KwInputGroupAddonProps,
+  KwInputGroupAddonSection,
+  KwInputGroupAddonContext,
+  KwInputGroupAddonPassThrough,
+} from "./components/KwInputGroup/types";
+
 export { default as KwInputIcon } from "./components/KwInputIcon/KwInputIcon.vue";
 export type {
   KwInputIconProps,
@@ -213,6 +237,14 @@ export type {
   KwInputIconContext,
   KwInputIconPassThrough,
 } from "./components/KwInputIcon/types";
+
+export { default as KwInputMask } from "./components/KwInputMask/KwInputMask.vue";
+export type {
+  KwInputMaskProps,
+  KwInputMaskSection,
+  KwInputMaskContext,
+  KwInputMaskPassThrough,
+} from "./components/KwInputMask/types";
 
 export { default as KwInputNumber } from "./components/KwInputNumber/KwInputNumber.vue";
 export type {
@@ -280,6 +312,14 @@ export type {
   KwPaginatorPassThrough,
 } from "./components/KwPaginator/types";
 
+export { default as KwPassword } from "./components/KwPassword/KwPassword.vue";
+export type {
+  KwPasswordProps,
+  KwPasswordSection,
+  KwPasswordContext,
+  KwPasswordPassThrough,
+} from "./components/KwPassword/types";
+
 export { default as KwPopover } from "./components/KwPopover/KwPopover.vue";
 export type {
   KwPopoverProps,
@@ -312,6 +352,14 @@ export type {
   KwRadioButtonPassThrough,
 } from "./components/KwRadioButton/types";
 
+export { default as KwRating } from "./components/KwRating/KwRating.vue";
+export type {
+  KwRatingProps,
+  KwRatingSection,
+  KwRatingContext,
+  KwRatingPassThrough,
+} from "./components/KwRating/types";
+
 export { default as KwSelect } from "./components/KwSelect/KwSelect.vue";
 export type {
   KwSelectProps,
@@ -336,6 +384,14 @@ export type {
   KwSkeletonContext,
   KwSkeletonPassThrough,
 } from "./components/KwSkeleton/types";
+
+export { default as KwSlider } from "./components/KwSlider/KwSlider.vue";
+export type {
+  KwSliderProps,
+  KwSliderSection,
+  KwSliderContext,
+  KwSliderPassThrough,
+} from "./components/KwSlider/types";
 
 export { default as KwStep } from "./components/KwStepper/KwStep.vue";
 export type {

@@ -1,8 +1,8 @@
 import type { KwenzioGlobalPT } from "../config";
 import { accordionContentPreset, accordionHeaderPreset, accordionPanelPreset, accordionPreset } from "../components/KwAccordion/preset";
 import { autoCompletePreset } from "../components/KwAutoComplete/preset";
-import { avatarGroupPreset } from "../components/KwAvatarGroup/preset";
 import { avatarPreset } from "../components/KwAvatar/preset";
+import { avatarGroupPreset } from "../components/KwAvatarGroup/preset";
 import { badgePreset } from "../components/KwBadge/preset";
 import { breadcrumbPreset } from "../components/KwBreadcrumb/preset";
 import { buttonPreset } from "../components/KwButton/preset";
@@ -17,9 +17,12 @@ import { drawerPreset } from "../components/KwDrawer/preset";
 import { emptyStatePreset } from "../components/KwEmptyState/preset";
 import { fileUploadPreset } from "../components/KwFileUpload/preset";
 import { floatLabelPreset } from "../components/KwFloatLabel/preset";
+import { fluidPreset } from "../components/KwFluid/preset";
 import { iconFieldPreset } from "../components/KwIconField/preset";
 import { iftaLabelPreset } from "../components/KwIftaLabel/preset";
+import { inputGroupAddonPreset, inputGroupPreset } from "../components/KwInputGroup/preset";
 import { inputIconPreset } from "../components/KwInputIcon/preset";
+import { inputMaskPreset } from "../components/KwInputMask/preset";
 import { inputNumberPreset } from "../components/KwInputNumber/preset";
 import { inputOtpPreset } from "../components/KwInputOtp/preset";
 import { inputTextPreset } from "../components/KwInputText/preset";
@@ -28,13 +31,16 @@ import { menuPreset } from "../components/KwMenu/preset";
 import { messagePreset } from "../components/KwMessage/preset";
 import { multiSelectPreset } from "../components/KwMultiSelect/preset";
 import { paginatorPreset } from "../components/KwPaginator/preset";
+import { passwordPreset } from "../components/KwPassword/preset";
 import { popoverPreset } from "../components/KwPopover/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
 import { progressSpinnerPreset } from "../components/KwProgressSpinner/preset";
 import { radioButtonPreset } from "../components/KwRadioButton/preset";
-import { selectButtonPreset } from "../components/KwSelectButton/preset";
+import { ratingPreset } from "../components/KwRating/preset";
 import { selectPreset } from "../components/KwSelect/preset";
+import { selectButtonPreset } from "../components/KwSelectButton/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
+import { sliderPreset } from "../components/KwSlider/preset";
 import { stepItemPreset, stepListPreset, stepPanelPreset, stepPanelsPreset, stepperPreset, stepPreset } from "../components/KwStepper/preset";
 import { tabListPreset, tabPanelPreset, tabPanelsPreset, tabPreset, tabsPreset } from "../components/KwTabs/preset";
 import { tagPreset } from "../components/KwTag/preset";
@@ -70,9 +76,13 @@ export const kwenzioPT: KwenzioGlobalPT = {
   emptyState: emptyStatePreset,
   fileUpload: fileUploadPreset,
   floatLabel: floatLabelPreset,
+  fluid: fluidPreset,
   iconField: iconFieldPreset,
   iftaLabel: iftaLabelPreset,
+  inputGroup: inputGroupPreset,
+  inputGroupAddon: inputGroupAddonPreset,
   inputIcon: inputIconPreset,
+  inputMask: inputMaskPreset,
   inputNumber: inputNumberPreset,
   inputOtp: inputOtpPreset,
   inputText: inputTextPreset,
@@ -81,13 +91,16 @@ export const kwenzioPT: KwenzioGlobalPT = {
   message: messagePreset,
   multiSelect: multiSelectPreset,
   paginator: paginatorPreset,
+  password: passwordPreset,
   popover: popoverPreset,
   progressBar: progressBarPreset,
   progressSpinner: progressSpinnerPreset,
   radioButton: radioButtonPreset,
+  rating: ratingPreset,
   select: selectPreset,
   selectButton: selectButtonPreset,
   skeleton: skeletonPreset,
+  slider: sliderPreset,
   step: stepPreset,
   stepItem: stepItemPreset,
   stepList: stepListPreset,
