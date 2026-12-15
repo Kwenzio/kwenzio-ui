@@ -102,6 +102,9 @@ export default defineConfig({
               { text: "Accordion", link: "/components/accordion" },
               { text: "Card", link: "/components/card" },
               { text: "Divider", link: "/components/divider" },
+              { text: "Fieldset", link: "/components/fieldset" },
+              { text: "Panel", link: "/components/panel" },
+              { text: "Toolbar", link: "/components/toolbar" },
             ],
           },
           {
@@ -112,6 +115,7 @@ export default defineConfig({
               { text: "AvatarGroup", link: "/components/avatar-group" },
               { text: "Badge", link: "/components/badge" },
               { text: "Chip", link: "/components/chip" },
+              { text: "MeterGroup", link: "/components/meter-group" },
               { text: "ProgressBar", link: "/components/progress-bar" },
               { text: "ProgressSpinner", link: "/components/progress-spinner" },
               { text: "Skeleton", link: "/components/skeleton" },

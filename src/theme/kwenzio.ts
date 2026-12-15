@@ -15,6 +15,7 @@ import { dialogPreset } from "../components/KwDialog/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
 import { drawerPreset } from "../components/KwDrawer/preset";
 import { emptyStatePreset } from "../components/KwEmptyState/preset";
+import { fieldsetPreset } from "../components/KwFieldset/preset";
 import { fileUploadPreset } from "../components/KwFileUpload/preset";
 import { floatLabelPreset } from "../components/KwFloatLabel/preset";
 import { fluidPreset } from "../components/KwFluid/preset";
@@ -29,8 +30,10 @@ import { inputTextPreset } from "../components/KwInputText/preset";
 import { listboxPreset } from "../components/KwListbox/preset";
 import { menuPreset } from "../components/KwMenu/preset";
 import { messagePreset } from "../components/KwMessage/preset";
+import { meterGroupPreset } from "../components/KwMeterGroup/preset";
 import { multiSelectPreset } from "../components/KwMultiSelect/preset";
 import { paginatorPreset } from "../components/KwPaginator/preset";
+import { panelPreset } from "../components/KwPanel/preset";
 import { passwordPreset } from "../components/KwPassword/preset";
 import { popoverPreset } from "../components/KwPopover/preset";
 import { progressBarPreset } from "../components/KwProgressBar/preset";
@@ -50,6 +53,7 @@ import { timelinePreset } from "../components/KwTimeline/preset";
 import { toastPreset } from "../components/KwToast/preset";
 import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
+import { toolbarPreset } from "../components/KwToolbar/preset";
 import { tooltipPreset } from "../components/KwTooltip/preset";
 
 // Kwenzio styles for Kwenzio components, applied through global PT.
@@ -74,6 +78,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   divider: dividerPreset,
   drawer: drawerPreset,
   emptyState: emptyStatePreset,
+  fieldset: fieldsetPreset,
   fileUpload: fileUploadPreset,
   floatLabel: floatLabelPreset,
   fluid: fluidPreset,
@@ -89,8 +94,10 @@ export const kwenzioPT: KwenzioGlobalPT = {
   listbox: listboxPreset,
   menu: menuPreset,
   message: messagePreset,
+  meterGroup: meterGroupPreset,
   multiSelect: multiSelectPreset,
   paginator: paginatorPreset,
+  panel: panelPreset,
   password: passwordPreset,
   popover: popoverPreset,
   progressBar: progressBarPreset,
@@ -119,5 +126,6 @@ export const kwenzioPT: KwenzioGlobalPT = {
   toast: toastPreset,
   toggleButton: toggleButtonPreset,
   toggleSwitch: toggleSwitchPreset,
+  toolbar: toolbarPreset,
   tooltip: tooltipPreset,
 };

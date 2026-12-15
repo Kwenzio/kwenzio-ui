@@ -173,6 +173,15 @@ export type {
   KwEmptyStatePassThrough,
 } from "./components/KwEmptyState/types";
 
+export { default as KwFieldset } from "./components/KwFieldset/KwFieldset.vue";
+export type {
+  KwFieldsetProps,
+  KwFieldsetSection,
+  KwFieldsetContext,
+  KwFieldsetPassThrough,
+  KwFieldsetSlots,
+} from "./components/KwFieldset/types";
+
 export { default as KwFileUpload } from "./components/KwFileUpload/KwFileUpload.vue";
 export type {
   KwFileUploadProps,
@@ -295,6 +304,14 @@ export type {
   KwMessagePassThrough,
 } from "./components/KwMessage/types";
 
+export { default as KwMeterGroup } from "./components/KwMeterGroup/KwMeterGroup.vue";
+export type {
+  KwMeterGroupProps,
+  KwMeterGroupSection,
+  KwMeterGroupContext,
+  KwMeterGroupPassThrough,
+} from "./components/KwMeterGroup/types";
+
 export { default as KwMultiSelect } from "./components/KwMultiSelect/KwMultiSelect.vue";
 export type {
   KwMultiSelectProps,
@@ -311,6 +328,15 @@ export type {
   KwPaginatorContext,
   KwPaginatorPassThrough,
 } from "./components/KwPaginator/types";
+
+export { default as KwPanel } from "./components/KwPanel/KwPanel.vue";
+export type {
+  KwPanelProps,
+  KwPanelSection,
+  KwPanelContext,
+  KwPanelPassThrough,
+  KwPanelSlots,
+} from "./components/KwPanel/types";
 
 export { default as KwPassword } from "./components/KwPassword/KwPassword.vue";
 export type {
@@ -540,6 +566,14 @@ export type {
   KwToggleSwitchContext,
   KwToggleSwitchPassThrough,
 } from "./components/KwToggleSwitch/types";
+
+export { default as KwToolbar } from "./components/KwToolbar/KwToolbar.vue";
+export type {
+  KwToolbarProps,
+  KwToolbarSection,
+  KwToolbarContext,
+  KwToolbarPassThrough,
+} from "./components/KwToolbar/types";
 
 export { vKwTooltip } from "./components/KwTooltip/vKwTooltip";
 export type {
