@@ -6,7 +6,7 @@ allowBuilds:
   msw: false
 
 # Security fixes for dev tools (Dependabot). The parents pin old versions:
-# histoire (tar, cross-spawn, esbuild, MCP server) and
+# histoire (tar, cross-spawn, esbuild, MCP server, zod) and
 # vitest-browser-vue > @vue/test-utils > js-beautify (glob, minimatch).
 # Remove each line when the parent depends on a fixed version.
 overrides:
@@ -18,3 +18,4 @@ overrides:
   "@hono/node-server": ^2.1.3
   glob: ^14.0.6
   minimatch: ^11.0.8
+  zod: ^4.6.6
