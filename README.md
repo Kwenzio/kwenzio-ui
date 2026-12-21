@@ -259,7 +259,7 @@ The long-term plan is to replace PrimeVue parts with our developed components. W
 The icon set is [Lucide](https://lucide.dev), through the [`@lucide/vue`](https://www.npmjs.com/package/@lucide/vue) package (ISC license).
 
 - **Content icons** come from your slots. kwenzio-ui gives no default content icon.
-- **Control icons** (for example close, chevrons and check) will use `@lucide/vue`, and each one will have a slot for your own icon. No component has a control icon so `@lucide/vue` is not a dependency yet.
+- **Control icons** (for example close, chevrons and check) use `@lucide/vue`. To use your own icon, fill the PrimeVue icon slot, or set the PrimeVue icon-class prop (for example `closeIcon`). Then the Lucide icon does not show.
 
 ## Development
 

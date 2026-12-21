@@ -23,18 +23,23 @@ Thank you for your interest in Kwenzio UI. This guide tells you how to set up th
 ### Prerequisites
 
 - **Node.js 22** or newer.
-- **pnpm 12.** It is the only supported package manager. npm and yarn fail in this project, because `devEngines` in `package.json` requires pnpm.
+- **A package manager.** **pnpm 12 is recommended.** npm and bun also work.
+  - **Yarn does not work yet.**
+  - Use one package manager for each clone. To change, delete `node_modules/` first. The package managers cannot share it.
 
 ### Install
 
 ```sh
 git clone git@github.com:Kwenzio/kwenzio-ui.git
 cd kwenzio-ui
-pnpm install
-pnpm exec playwright install chromium   # one time: the browser that the tests use
+pnpm install                              # or: npm install / bun install
+pnpm exec playwright install chromium     # one time: the browser that the tests use
+                                          # or: npx playwright … / bunx playwright …
 ```
 
 ### Scripts
+
+The commands below use pnpm. With npm, write `npm run <script>`. With bun, write `bun run <script>`.
 
 | Command             | What it does                                                             |
 | ------------------- | ------------------------------------------------------------------------ |
@@ -122,7 +127,7 @@ Every new component must:
 - Never edit `dist/` or `node_modules/`.
 - Do not copy PrimeVue source code into this repository. Import PrimeVue components one at a time (for example `import Select from "primevue/select"`).
 - PrimeVue is always in **unstyled mode**. Do not use its styled mode, its design tokens, its `p-*` CSS classes or any PrimeVue preset.
-- Only PrimeVue 4 is supported. Do not upgrade to PrimeVue 5. Its license is not MIT. See the [README](./README.md#why-primevue-4-only).
+- Only PrimeVue 4 is supported. Do not upgrade to PrimeVue 5. Its license is not MIT. See the [README](./README.md#why-primevue-4).
 
 ## Styling rules
 
