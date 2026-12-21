@@ -20,6 +20,22 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - The toggle button of `KwPanel` gets the `KwButton` styles and the global `button` pt.
 - The `KwMeterGroup` wrapper. Its parts get the chart colors in order, unless an item has its own `color`.
   - `KwMeterGroup`: `aria-valuemin` is `0` and `aria-valuemax` is `100`, as `aria-valuenow` is a percent. `aria-valuetext` gives the percent, unless you give your own. PrimeVue 4.5.5 gives `min` and `max` as the range.
+- The `KwSplitter` and `KwSplitterPanel` wrappers.
+  - `KwSplitterPanel` has the Vue name `SplitterPanel`, because PrimeVue's Splitter finds its panels by that name.
+  - `KwSplitter` handles the arrow keys itself. In PrimeVue 4.5.5, they move the gutter by 1 pixel with 2 panels, and in the wrong direction with 3 or more. The keys follow RTL, and <kbd>Home</kbd> and <kbd>End</kbd> go to the smallest and the largest size.
+  - The gutter handle has the name "Resize panels", `aria-valuemin="0"`, `aria-valuemax="100"`, its own `aria-valuenow` on each gutter, and the correct `aria-orientation`.
+- The `KwInplace` wrapper.
+  - <kbd>Space</kbd> also opens the display, and <kbd>Escape</kbd> closes the content. PrimeVue 4.5.5 opens it only with <kbd>Enter</kbd> and has no <kbd>Escape</kbd>.
+  - When the content opens, the focus goes to its first field. In PrimeVue 4.5.5, the focus goes to the page.
+  - A disabled display is not in the Tab order and has `aria-disabled="true"`.
+- The `KwDataView` wrapper.
+  - Its paginator gets the `KwPaginator` styles and the global `paginator` pt. It is PrimeVue's own paginator, so its page icons are PrimeVue's, not Lucide, and they have no slots. They flip in RTL.
+  - With `paginatorPosition="both"`, the 2 paginator landmarks are named "Pagination, top" and "Pagination, bottom". The text comes from the new PrimeVue locale keys `aria.paginationTop` and `aria.paginationBottom`. PrimeVue 4.5.5 gives them no name.
+- The `KwTree` wrapper.
+  - Its icons are Lucide's `ChevronRight`, `ChevronDown`, `Check`, `Minus`, `Search` and `LoaderCircle`. The closed chevron flips in RTL. The icon slots get the section's classes and attributes in their scope.
+  - The search field and the node checkboxes get the `KwInputText` and `KwCheckbox` styles.
+  - Correct ARIA: `aria-selected` in single and multiple mode and `aria-checked` (with `"mixed"`) in checkbox mode, `aria-setsize` as the number of siblings, no `aria-expanded` on leaves, and `aria-multiselectable` in multiple and checkbox mode. PrimeVue 4.5.5 swaps the selected and checked states, and gives the number of children as the set size.
+  - <kbd>Right</kbd> opens a node and the focus stays, <kbd>Left</kbd> and <kbd>Right</kbd> follow RTL, and <kbd>Home</kbd> and <kbd>End</kbd> go to the first and the last node. PrimeVue 4.5.5 moves the focus when <kbd>Right</kbd> opens a node, and has no <kbd>Home</kbd> or <kbd>End</kbd>.
 - New tokens in `theme.css`: `kw-chart-1` to `kw-chart-5`, the series colors for charts and meters. Use them in this order. Each pair that can touch, chart-5 next to chart-1 included, stays distinct for red-green colorblind users.
 
 ## [0.0.2] - 2026-12-06

@@ -130,6 +130,14 @@ export type {
 } from "./components/KwConfirmDialog/types";
 export { useKwConfirm, type KwConfirmMethods } from "./components/KwConfirmDialog/useKwConfirm";
 
+export { default as KwDataView } from "./components/KwDataView/KwDataView.vue";
+export type {
+  KwDataViewProps,
+  KwDataViewSection,
+  KwDataViewContext,
+  KwDataViewPassThrough,
+} from "./components/KwDataView/types";
+
 export { default as KwDatePicker } from "./components/KwDatePicker/KwDatePicker.vue";
 export type {
   KwDatePickerProps,
@@ -222,6 +230,14 @@ export type {
   KwIftaLabelContext,
   KwIftaLabelPassThrough,
 } from "./components/KwIftaLabel/types";
+
+export { default as KwInplace } from "./components/KwInplace/KwInplace.vue";
+export type {
+  KwInplaceProps,
+  KwInplaceSection,
+  KwInplaceContext,
+  KwInplacePassThrough,
+} from "./components/KwInplace/types";
 
 export { default as KwInputGroup } from "./components/KwInputGroup/KwInputGroup.vue";
 export type {
@@ -419,6 +435,19 @@ export type {
   KwSliderPassThrough,
 } from "./components/KwSlider/types";
 
+export { default as KwSplitter } from "./components/KwSplitter/KwSplitter.vue";
+export { default as KwSplitterPanel } from "./components/KwSplitter/KwSplitterPanel.vue";
+export type {
+  KwSplitterProps,
+  KwSplitterSection,
+  KwSplitterContext,
+  KwSplitterPassThrough,
+  KwSplitterPanelProps,
+  KwSplitterPanelSection,
+  KwSplitterPanelContext,
+  KwSplitterPanelPassThrough,
+} from "./components/KwSplitter/types";
+
 export { default as KwStep } from "./components/KwStepper/KwStep.vue";
 export type {
   KwStepProps,
@@ -583,6 +612,15 @@ export type {
   KwTooltipContext,
   KwTooltipPassThrough,
 } from "./components/KwTooltip/types";
+
+export { default as KwTree } from "./components/KwTree/KwTree.vue";
+export type {
+  KwTreeProps,
+  KwTreeSection,
+  KwTreeContext,
+  KwTreePassThrough,
+  KwTreeSlots,
+} from "./components/KwTree/types";
 
 // Pass Through types, for writing typed presets
 export type { PassThrough, PTSection, PTAttrs, PTContext } from "./utils/pt";

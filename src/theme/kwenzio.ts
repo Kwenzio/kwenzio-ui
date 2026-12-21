@@ -10,6 +10,7 @@ import { cardPreset } from "../components/KwCard/preset";
 import { checkboxPreset } from "../components/KwCheckbox/preset";
 import { chipPreset } from "../components/KwChip/preset";
 import { confirmDialogPreset } from "../components/KwConfirmDialog/preset";
+import { dataViewPreset } from "../components/KwDataView/preset";
 import { datePickerPreset } from "../components/KwDatePicker/preset";
 import { dialogPreset } from "../components/KwDialog/preset";
 import { dividerPreset } from "../components/KwDivider/preset";
@@ -21,6 +22,7 @@ import { floatLabelPreset } from "../components/KwFloatLabel/preset";
 import { fluidPreset } from "../components/KwFluid/preset";
 import { iconFieldPreset } from "../components/KwIconField/preset";
 import { iftaLabelPreset } from "../components/KwIftaLabel/preset";
+import { inplacePreset } from "../components/KwInplace/preset";
 import { inputGroupAddonPreset, inputGroupPreset } from "../components/KwInputGroup/preset";
 import { inputIconPreset } from "../components/KwInputIcon/preset";
 import { inputMaskPreset } from "../components/KwInputMask/preset";
@@ -44,6 +46,7 @@ import { selectPreset } from "../components/KwSelect/preset";
 import { selectButtonPreset } from "../components/KwSelectButton/preset";
 import { skeletonPreset } from "../components/KwSkeleton/preset";
 import { sliderPreset } from "../components/KwSlider/preset";
+import { splitterPanelPreset, splitterPreset } from "../components/KwSplitter/preset";
 import { stepItemPreset, stepListPreset, stepPanelPreset, stepPanelsPreset, stepperPreset, stepPreset } from "../components/KwStepper/preset";
 import { tabListPreset, tabPanelPreset, tabPanelsPreset, tabPreset, tabsPreset } from "../components/KwTabs/preset";
 import { tagPreset } from "../components/KwTag/preset";
@@ -55,6 +58,7 @@ import { toggleButtonPreset } from "../components/KwToggleButton/preset";
 import { toggleSwitchPreset } from "../components/KwToggleSwitch/preset";
 import { toolbarPreset } from "../components/KwToolbar/preset";
 import { tooltipPreset } from "../components/KwTooltip/preset";
+import { treePreset } from "../components/KwTree/preset";
 
 // Kwenzio styles for Kwenzio components, applied through global PT.
 // Each preset lives in its component folder
@@ -73,6 +77,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   checkbox: checkboxPreset,
   chip: chipPreset,
   confirmDialog: confirmDialogPreset,
+  dataView: dataViewPreset,
   datePicker: datePickerPreset,
   dialog: dialogPreset,
   divider: dividerPreset,
@@ -84,6 +89,7 @@ export const kwenzioPT: KwenzioGlobalPT = {
   fluid: fluidPreset,
   iconField: iconFieldPreset,
   iftaLabel: iftaLabelPreset,
+  inplace: inplacePreset,
   inputGroup: inputGroupPreset,
   inputGroupAddon: inputGroupAddonPreset,
   inputIcon: inputIconPreset,
@@ -108,6 +114,8 @@ export const kwenzioPT: KwenzioGlobalPT = {
   selectButton: selectButtonPreset,
   skeleton: skeletonPreset,
   slider: sliderPreset,
+  splitter: splitterPreset,
+  splitterPanel: splitterPanelPreset,
   step: stepPreset,
   stepItem: stepItemPreset,
   stepList: stepListPreset,
@@ -128,4 +136,5 @@ export const kwenzioPT: KwenzioGlobalPT = {
   toggleSwitch: toggleSwitchPreset,
   toolbar: toolbarPreset,
   tooltip: tooltipPreset,
+  tree: treePreset,
 };
