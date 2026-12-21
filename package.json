@@ -1,6 +1,6 @@
 {
   "name": "kwenzio-ui",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "description": "SaaS components for Vue 3, built on PrimeVue in unstyled mode and styled with Tailwind CSS v4.",
   "types": "./dist/index.d.ts",
   "module": "./dist/index.js",

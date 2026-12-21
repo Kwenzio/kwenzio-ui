@@ -6,6 +6,10 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-21
+
+This release completes Phase 1 of the roadmap: the Kw wrappers for the PrimeVue components. DataTable and VirtualScroller come later.
+
 ### Added
 
 - Form wrappers: `KwPassword`, `KwInputMask`, `KwSlider`, `KwRating`, `KwFluid`, and the group `KwInputGroup` (`KwInputGroupAddon`).
@@ -100,6 +104,7 @@ The first release.
 - The `kwenzioPT` and `primevuePT` presets. `primevuePT` is empty for now.
 - The Pass Through types: `KwenzioGlobalPT`, `PassThrough`, `PTSection`, `PTAttrs` and `PTContext`.
 
-[Unreleased]: https://github.com/Kwenzio/kwenzio-ui/compare/v0.0.2...HEAD
+[Unreleased]: https://github.com/Kwenzio/kwenzio-ui/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Kwenzio/kwenzio-ui/compare/v0.0.2...v0.1.0
 [0.0.2]: https://github.com/Kwenzio/kwenzio-ui/releases/tag/v0.0.2
 [0.0.1]: https://github.com/Kwenzio/kwenzio-ui/releases/tag/v0.0.1
