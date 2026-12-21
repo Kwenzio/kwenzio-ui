@@ -15,6 +15,12 @@ Until version 1.0, a minor version can have breaking changes. Each breaking chan
   - `KwPassword`: the name of that button comes from the new PrimeVue locale key `aria.showPassword`, or "Show password".
   - `KwPassword`: the type of `autocomplete` is `string`, as on `KwInputText`.
   - `KwSlider`: a disabled handle is not in the Tab order and has `aria-disabled="true"`. In PrimeVue 4.5.5, its arrow keys still change the value.
+- Panel and layout wrappers: `KwPanel`, `KwFieldset` and `KwToolbar`.
+  - The toggle icons of `KwPanel` and `KwFieldset` are Lucide's `Plus` and `Minus`. Their `toggleicon` slot gets the icon's classes and attributes in its scope.
+  - The toggle button of `KwPanel` gets the `KwButton` styles and the global `button` pt.
+- The `KwMeterGroup` wrapper. Its parts get the chart colors in order, unless an item has its own `color`.
+  - `KwMeterGroup`: `aria-valuemin` is `0` and `aria-valuemax` is `100`, as `aria-valuenow` is a percent. `aria-valuetext` gives the percent, unless you give your own. PrimeVue 4.5.5 gives `min` and `max` as the range.
+- New tokens in `theme.css`: `kw-chart-1` to `kw-chart-5`, the series colors for charts and meters. Use them in this order. Each pair that can touch, chart-5 next to chart-1 included, stays distinct for red-green colorblind users.
 
 ## [0.0.2] - 2026-12-06
 
