@@ -1,9 +1,12 @@
-# build & deploy docs
+# build & deploy docs. The site shows the released version, not master
 name: Deploy docs
 
 on:
-  push:
-    branches: [master]
+  # a published GitHub Release (pre-releases too). It builds the docs of its tag
+  release:
+    types: [published]
+  # a manual run: choose the latest tag in "Use workflow from".
+  # A run from master also shows the pages of unreleased components
   workflow_dispatch:
 
 # reads only

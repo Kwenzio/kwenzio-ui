@@ -19,7 +19,10 @@ jobs:
     # trusted publishing needs a GitHub-hosted runner
     runs-on: ubuntu-latest
     steps:
+      # the full history: the master check below needs it
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       # install pnpm and Node, then run pnpm install. No cache in a release build
       - uses: pnpm/setup@v3
@@ -34,6 +37,23 @@ jobs:
           version="v$(node -p 'require("./package.json").version')"
           if [ "$GITHUB_REF_NAME" != "$version" ]; then
             echo "::error::The tag $GITHUB_REF_NAME is not the package version $version"
+            exit 1
+          fi
+
+      # only reviewed code is released: the tagged commit must be on master
+      - name: Check that the tag is on master
+        run: |
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/master; then
+            echo "::error::The tag $GITHUB_REF_NAME is not on master. Tag a merge commit of master"
+            exit 1
+          fi
+
+      # the CHANGELOG must have a dated section for this version, for example "## [0.1.0] - 2026-12-21"
+      - name: Check the CHANGELOG
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          if ! grep -qE "^## \[${version//./\\.}\] - [0-9]{4}-[0-9]{2}-[0-9]{2}$" CHANGELOG.md; then
+            echo "::error::CHANGELOG.md has no section \"## [$version] - YYYY-MM-DD\""
             exit 1
           fi
 
