@@ -4,6 +4,8 @@ All notable changes to kwenzio-ui are listed here. The format is based on [Keep 
 
 Until version 1.0, a minor version can have breaking changes. Each breaking change is listed under **Breaking**.
 
+## [Unreleased]
+
 ## [0.1.0] - 2026-12-21
 
 This release completes Phase 1 of the roadmap: the Kw wrappers for the PrimeVue components. DataTable and VirtualScroller come later.
